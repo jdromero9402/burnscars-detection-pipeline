@@ -1,0 +1,655 @@
+codigo,municipio,anio_mes,firms,ungrd,ideam,categoria
+99001,puerto carreno,2015-01,56,0,0,solo_firms
+99524,la primavera,2015-01,97,0,0,solo_firms
+99624,santa rosalia,2015-01,25,0,0,solo_firms
+99773,cumaribo,2015-01,181,0,0,solo_firms
+99001,puerto carreno,2015-02,41,1,1,ambos
+99524,la primavera,2015-02,63,0,0,solo_firms
+99624,santa rosalia,2015-02,17,0,0,solo_firms
+99773,cumaribo,2015-02,248,0,0,solo_firms
+99001,puerto carreno,2015-03,50,0,0,solo_firms
+99524,la primavera,2015-03,64,0,0,solo_firms
+99624,santa rosalia,2015-03,20,0,0,solo_firms
+99773,cumaribo,2015-03,207,0,0,solo_firms
+99001,puerto carreno,2015-04,15,0,0,solo_firms
+99524,la primavera,2015-04,27,0,0,solo_firms
+99624,santa rosalia,2015-04,4,0,0,solo_firms
+99773,cumaribo,2015-04,18,0,0,solo_firms
+99001,puerto carreno,2015-05,10,0,0,solo_firms
+99524,la primavera,2015-05,29,0,0,solo_firms
+99624,santa rosalia,2015-05,6,0,0,solo_firms
+99773,cumaribo,2015-05,18,0,0,solo_firms
+99001,puerto carreno,2015-06,9,0,0,solo_firms
+99524,la primavera,2015-06,28,0,0,solo_firms
+99624,santa rosalia,2015-06,5,0,0,solo_firms
+99773,cumaribo,2015-06,14,0,0,solo_firms
+99001,puerto carreno,2015-07,9,0,0,solo_firms
+99524,la primavera,2015-07,23,0,0,solo_firms
+99624,santa rosalia,2015-07,2,0,0,solo_firms
+99773,cumaribo,2015-07,18,0,0,solo_firms
+99001,puerto carreno,2015-08,1,0,0,solo_firms
+99524,la primavera,2015-08,41,0,0,solo_firms
+99624,santa rosalia,2015-08,7,0,0,solo_firms
+99773,cumaribo,2015-08,33,0,0,solo_firms
+99001,puerto carreno,2015-09,7,0,0,solo_firms
+99524,la primavera,2015-09,34,0,0,solo_firms
+99624,santa rosalia,2015-09,10,0,0,solo_firms
+99773,cumaribo,2015-09,58,0,0,solo_firms
+99001,puerto carreno,2015-10,9,0,0,solo_firms
+99524,la primavera,2015-10,54,0,0,solo_firms
+99624,santa rosalia,2015-10,8,0,0,solo_firms
+99773,cumaribo,2015-10,69,0,0,solo_firms
+99001,puerto carreno,2015-11,22,0,0,solo_firms
+99524,la primavera,2015-11,54,0,0,solo_firms
+99624,santa rosalia,2015-11,12,0,0,solo_firms
+99773,cumaribo,2015-11,80,0,0,solo_firms
+99001,puerto carreno,2015-12,40,0,0,solo_firms
+99524,la primavera,2015-12,62,0,0,solo_firms
+99624,santa rosalia,2015-12,20,0,0,solo_firms
+99773,cumaribo,2015-12,134,0,0,solo_firms
+99001,puerto carreno,2016-01,67,0,0,solo_firms
+99524,la primavera,2016-01,128,0,0,solo_firms
+99624,santa rosalia,2016-01,37,0,0,solo_firms
+99773,cumaribo,2016-01,294,0,1,ambos
+99001,puerto carreno,2016-02,42,20,20,ambos
+99524,la primavera,2016-02,67,0,0,solo_firms
+99624,santa rosalia,2016-02,20,0,0,solo_firms
+99773,cumaribo,2016-02,155,1,2,ambos
+99001,puerto carreno,2016-03,36,37,37,ambos
+99524,la primavera,2016-03,65,0,0,solo_firms
+99624,santa rosalia,2016-03,15,0,0,solo_firms
+99773,cumaribo,2016-03,179,1,2,ambos
+99001,puerto carreno,2016-04,5,0,0,solo_firms
+99524,la primavera,2016-04,25,0,0,solo_firms
+99624,santa rosalia,2016-04,6,0,0,solo_firms
+99773,cumaribo,2016-04,18,0,0,solo_firms
+99001,puerto carreno,2016-05,4,0,0,solo_firms
+99524,la primavera,2016-05,13,0,0,solo_firms
+99773,cumaribo,2016-05,5,0,0,solo_firms
+99001,puerto carreno,2016-06,10,0,0,solo_firms
+99524,la primavera,2016-06,20,0,0,solo_firms
+99624,santa rosalia,2016-06,5,0,0,solo_firms
+99773,cumaribo,2016-06,17,0,0,solo_firms
+99001,puerto carreno,2016-07,10,0,0,solo_firms
+99524,la primavera,2016-07,26,0,0,solo_firms
+99624,santa rosalia,2016-07,6,0,0,solo_firms
+99773,cumaribo,2016-07,19,0,0,solo_firms
+99001,puerto carreno,2016-08,9,0,0,solo_firms
+99524,la primavera,2016-08,53,0,0,solo_firms
+99624,santa rosalia,2016-08,11,0,0,solo_firms
+99773,cumaribo,2016-08,32,0,2,ambos
+99001,puerto carreno,2016-09,12,0,0,solo_firms
+99524,la primavera,2016-09,49,0,0,solo_firms
+99624,santa rosalia,2016-09,8,0,0,solo_firms
+99773,cumaribo,2016-09,51,0,0,solo_firms
+99001,puerto carreno,2016-10,9,0,0,solo_firms
+99524,la primavera,2016-10,38,0,0,solo_firms
+99624,santa rosalia,2016-10,7,0,0,solo_firms
+99773,cumaribo,2016-10,70,0,0,solo_firms
+99001,puerto carreno,2016-11,8,0,0,solo_firms
+99524,la primavera,2016-11,54,0,0,solo_firms
+99624,santa rosalia,2016-11,9,0,0,solo_firms
+99773,cumaribo,2016-11,67,0,0,solo_firms
+99001,puerto carreno,2016-12,32,3,3,ambos
+99524,la primavera,2016-12,61,0,0,solo_firms
+99624,santa rosalia,2016-12,14,0,0,solo_firms
+99773,cumaribo,2016-12,135,0,0,solo_firms
+99001,puerto carreno,2017-01,42,2,2,ambos
+99524,la primavera,2017-01,64,0,0,solo_firms
+99624,santa rosalia,2017-01,15,0,0,solo_firms
+99773,cumaribo,2017-01,201,0,0,solo_firms
+99001,puerto carreno,2017-02,48,5,5,ambos
+99524,la primavera,2017-02,93,0,0,solo_firms
+99624,santa rosalia,2017-02,22,0,0,solo_firms
+99773,cumaribo,2017-02,224,2,3,ambos
+99001,puerto carreno,2017-03,23,0,0,solo_firms
+99524,la primavera,2017-03,34,0,0,solo_firms
+99624,santa rosalia,2017-03,7,0,0,solo_firms
+99773,cumaribo,2017-03,121,1,0,ambos
+99001,puerto carreno,2017-04,13,0,0,solo_firms
+99524,la primavera,2017-04,33,0,0,solo_firms
+99624,santa rosalia,2017-04,14,0,0,solo_firms
+99773,cumaribo,2017-04,52,0,0,solo_firms
+99001,puerto carreno,2017-05,10,0,0,solo_firms
+99524,la primavera,2017-05,36,0,0,solo_firms
+99624,santa rosalia,2017-05,14,0,0,solo_firms
+99773,cumaribo,2017-05,24,0,0,solo_firms
+99001,puerto carreno,2017-06,4,0,0,solo_firms
+99524,la primavera,2017-06,15,0,0,solo_firms
+99773,cumaribo,2017-06,19,0,0,solo_firms
+99001,puerto carreno,2017-07,12,0,0,solo_firms
+99524,la primavera,2017-07,26,0,0,solo_firms
+99624,santa rosalia,2017-07,3,0,0,solo_firms
+99773,cumaribo,2017-07,18,0,0,solo_firms
+99001,puerto carreno,2017-08,17,0,0,solo_firms
+99524,la primavera,2017-08,26,0,0,solo_firms
+99624,santa rosalia,2017-08,19,0,0,solo_firms
+99773,cumaribo,2017-08,62,0,0,solo_firms
+99001,puerto carreno,2017-09,5,0,0,solo_firms
+99524,la primavera,2017-09,42,0,0,solo_firms
+99624,santa rosalia,2017-09,17,0,0,solo_firms
+99773,cumaribo,2017-09,70,0,0,solo_firms
+99001,puerto carreno,2017-10,8,0,0,solo_firms
+99524,la primavera,2017-10,38,0,0,solo_firms
+99624,santa rosalia,2017-10,5,0,0,solo_firms
+99773,cumaribo,2017-10,56,0,0,solo_firms
+99001,puerto carreno,2017-11,24,0,0,solo_firms
+99524,la primavera,2017-11,72,0,0,solo_firms
+99624,santa rosalia,2017-11,18,0,0,solo_firms
+99773,cumaribo,2017-11,86,0,0,solo_firms
+99001,puerto carreno,2017-12,45,0,0,solo_firms
+99524,la primavera,2017-12,88,0,0,solo_firms
+99624,santa rosalia,2017-12,34,0,0,solo_firms
+99773,cumaribo,2017-12,222,0,0,solo_firms
+99001,puerto carreno,2018-01,31,2,2,ambos
+99524,la primavera,2018-01,78,0,0,solo_firms
+99624,santa rosalia,2018-01,25,0,0,solo_firms
+99773,cumaribo,2018-01,191,2,3,ambos
+99001,puerto carreno,2018-02,54,8,7,ambos
+99524,la primavera,2018-02,87,1,1,ambos
+99624,santa rosalia,2018-02,27,0,0,solo_firms
+99773,cumaribo,2018-02,290,1,12,ambos
+99001,puerto carreno,2018-03,49,1,1,ambos
+99524,la primavera,2018-03,49,0,0,solo_firms
+99624,santa rosalia,2018-03,18,0,0,solo_firms
+99773,cumaribo,2018-03,136,0,3,ambos
+99001,puerto carreno,2018-04,10,0,0,solo_firms
+99524,la primavera,2018-04,24,0,0,solo_firms
+99624,santa rosalia,2018-04,8,0,0,solo_firms
+99773,cumaribo,2018-04,15,0,0,solo_firms
+99001,puerto carreno,2018-05,3,0,0,solo_firms
+99524,la primavera,2018-05,14,0,0,solo_firms
+99624,santa rosalia,2018-05,5,0,0,solo_firms
+99773,cumaribo,2018-05,13,0,0,solo_firms
+99001,puerto carreno,2018-06,4,0,0,solo_firms
+99524,la primavera,2018-06,1,0,0,solo_firms
+99773,cumaribo,2018-06,7,0,0,solo_firms
+99001,puerto carreno,2018-07,5,0,0,solo_firms
+99524,la primavera,2018-07,12,0,0,solo_firms
+99624,santa rosalia,2018-07,1,0,0,solo_firms
+99773,cumaribo,2018-07,8,0,0,solo_firms
+99001,puerto carreno,2018-08,15,0,0,solo_firms
+99524,la primavera,2018-08,26,0,0,solo_firms
+99624,santa rosalia,2018-08,3,0,0,solo_firms
+99773,cumaribo,2018-08,26,0,0,solo_firms
+99001,puerto carreno,2018-09,9,0,0,solo_firms
+99524,la primavera,2018-09,16,0,0,solo_firms
+99624,santa rosalia,2018-09,4,0,0,solo_firms
+99773,cumaribo,2018-09,27,0,1,ambos
+99001,puerto carreno,2018-10,8,0,0,solo_firms
+99524,la primavera,2018-10,30,0,0,solo_firms
+99624,santa rosalia,2018-10,3,0,0,solo_firms
+99773,cumaribo,2018-10,25,0,0,solo_firms
+99001,puerto carreno,2018-11,18,0,0,solo_firms
+99524,la primavera,2018-11,46,0,0,solo_firms
+99624,santa rosalia,2018-11,6,0,0,solo_firms
+99773,cumaribo,2018-11,75,0,0,solo_firms
+99001,puerto carreno,2018-12,52,0,0,solo_firms
+99524,la primavera,2018-12,73,0,0,solo_firms
+99624,santa rosalia,2018-12,20,0,0,solo_firms
+99773,cumaribo,2018-12,211,1,2,ambos
+99001,puerto carreno,2019-01,39,1,1,ambos
+99524,la primavera,2019-01,78,0,0,solo_firms
+99624,santa rosalia,2019-01,21,0,0,solo_firms
+99773,cumaribo,2019-01,220,0,0,solo_firms
+99001,puerto carreno,2019-02,39,1,1,ambos
+99524,la primavera,2019-02,61,0,0,solo_firms
+99624,santa rosalia,2019-02,28,0,0,solo_firms
+99773,cumaribo,2019-02,241,0,0,solo_firms
+99001,puerto carreno,2019-03,20,0,0,solo_firms
+99524,la primavera,2019-03,31,0,0,solo_firms
+99624,santa rosalia,2019-03,10,0,0,solo_firms
+99773,cumaribo,2019-03,101,0,0,solo_firms
+99001,puerto carreno,2019-04,12,1,1,ambos
+99524,la primavera,2019-04,19,0,0,solo_firms
+99624,santa rosalia,2019-04,2,0,0,solo_firms
+99773,cumaribo,2019-04,44,0,0,solo_firms
+99001,puerto carreno,2019-05,3,2,2,ambos
+99524,la primavera,2019-05,11,0,0,solo_firms
+99624,santa rosalia,2019-05,4,0,0,solo_firms
+99773,cumaribo,2019-05,14,0,0,solo_firms
+99001,puerto carreno,2019-06,7,0,0,solo_firms
+99524,la primavera,2019-06,16,0,0,solo_firms
+99773,cumaribo,2019-06,14,0,0,solo_firms
+99001,puerto carreno,2019-07,7,0,0,solo_firms
+99524,la primavera,2019-07,9,0,0,solo_firms
+99624,santa rosalia,2019-07,1,0,0,solo_firms
+99773,cumaribo,2019-07,16,0,2,ambos
+99001,puerto carreno,2019-08,7,0,0,solo_firms
+99524,la primavera,2019-08,25,0,0,solo_firms
+99624,santa rosalia,2019-08,11,0,0,solo_firms
+99773,cumaribo,2019-08,32,0,0,solo_firms
+99001,puerto carreno,2019-09,4,0,0,solo_firms
+99524,la primavera,2019-09,27,0,0,solo_firms
+99624,santa rosalia,2019-09,7,0,0,solo_firms
+99773,cumaribo,2019-09,34,0,1,ambos
+99001,puerto carreno,2019-10,15,0,0,solo_firms
+99524,la primavera,2019-10,31,0,0,solo_firms
+99624,santa rosalia,2019-10,10,0,0,solo_firms
+99773,cumaribo,2019-10,51,0,0,solo_firms
+99001,puerto carreno,2019-11,17,0,0,solo_firms
+99524,la primavera,2019-11,44,0,0,solo_firms
+99624,santa rosalia,2019-11,11,0,0,solo_firms
+99773,cumaribo,2019-11,125,0,0,solo_firms
+99001,puerto carreno,2019-12,25,0,0,solo_firms
+99524,la primavera,2019-12,52,0,0,solo_firms
+99624,santa rosalia,2019-12,13,0,0,solo_firms
+99773,cumaribo,2019-12,134,0,0,solo_firms
+99001,puerto carreno,2020-01,58,0,0,solo_firms
+99524,la primavera,2020-01,92,2,2,ambos
+99624,santa rosalia,2020-01,31,0,0,solo_firms
+99773,cumaribo,2020-01,277,1,1,ambos
+99001,puerto carreno,2020-02,52,3,3,ambos
+99524,la primavera,2020-02,89,2,2,ambos
+99624,santa rosalia,2020-02,32,0,0,solo_firms
+99773,cumaribo,2020-02,302,1,1,ambos
+99001,puerto carreno,2020-03,43,3,3,ambos
+99524,la primavera,2020-03,65,9,9,ambos
+99624,santa rosalia,2020-03,16,0,0,solo_firms
+99773,cumaribo,2020-03,212,0,0,solo_firms
+99001,puerto carreno,2020-04,13,0,0,solo_firms
+99524,la primavera,2020-04,32,1,1,ambos
+99624,santa rosalia,2020-04,6,0,0,solo_firms
+99773,cumaribo,2020-04,47,0,0,solo_firms
+99001,puerto carreno,2020-05,2,0,0,solo_firms
+99524,la primavera,2020-05,16,0,0,solo_firms
+99773,cumaribo,2020-05,7,0,0,solo_firms
+99001,puerto carreno,2020-06,5,0,0,solo_firms
+99524,la primavera,2020-06,18,0,0,solo_firms
+99624,santa rosalia,2020-06,1,0,0,solo_firms
+99773,cumaribo,2020-06,14,0,0,solo_firms
+99001,puerto carreno,2020-07,4,0,0,solo_firms
+99524,la primavera,2020-07,26,0,0,solo_firms
+99624,santa rosalia,2020-07,9,0,0,solo_firms
+99773,cumaribo,2020-07,21,0,0,solo_firms
+99001,puerto carreno,2020-08,2,0,0,solo_firms
+99524,la primavera,2020-08,28,0,0,solo_firms
+99624,santa rosalia,2020-08,4,0,0,solo_firms
+99773,cumaribo,2020-08,13,0,0,solo_firms
+99001,puerto carreno,2020-09,4,0,0,solo_firms
+99524,la primavera,2020-09,26,0,0,solo_firms
+99624,santa rosalia,2020-09,3,0,0,solo_firms
+99773,cumaribo,2020-09,40,0,0,solo_firms
+99001,puerto carreno,2020-10,6,0,0,solo_firms
+99524,la primavera,2020-10,31,0,0,solo_firms
+99624,santa rosalia,2020-10,13,0,0,solo_firms
+99773,cumaribo,2020-10,60,0,0,solo_firms
+99001,puerto carreno,2020-11,14,0,0,solo_firms
+99524,la primavera,2020-11,26,0,0,solo_firms
+99624,santa rosalia,2020-11,6,0,0,solo_firms
+99773,cumaribo,2020-11,59,0,0,solo_firms
+99001,puerto carreno,2020-12,16,0,0,solo_firms
+99524,la primavera,2020-12,51,0,0,solo_firms
+99624,santa rosalia,2020-12,17,0,0,solo_firms
+99773,cumaribo,2020-12,132,0,0,solo_firms
+99001,puerto carreno,2021-01,42,0,0,solo_firms
+99524,la primavera,2021-01,82,0,0,solo_firms
+99624,santa rosalia,2021-01,24,0,0,solo_firms
+99773,cumaribo,2021-01,217,0,0,solo_firms
+99001,puerto carreno,2021-02,41,2,2,ambos
+99524,la primavera,2021-02,49,0,0,solo_firms
+99624,santa rosalia,2021-02,26,0,0,solo_firms
+99773,cumaribo,2021-02,226,4,4,ambos
+99001,puerto carreno,2021-03,31,3,3,ambos
+99524,la primavera,2021-03,34,0,0,solo_firms
+99624,santa rosalia,2021-03,8,0,0,solo_firms
+99773,cumaribo,2021-03,126,0,0,solo_firms
+99001,puerto carreno,2021-04,10,1,1,ambos
+99524,la primavera,2021-04,17,0,0,solo_firms
+99624,santa rosalia,2021-04,4,0,0,solo_firms
+99773,cumaribo,2021-04,59,0,0,solo_firms
+99001,puerto carreno,2021-05,4,0,0,solo_firms
+99524,la primavera,2021-05,18,0,0,solo_firms
+99624,santa rosalia,2021-05,4,0,0,solo_firms
+99773,cumaribo,2021-05,14,0,0,solo_firms
+99001,puerto carreno,2021-06,5,0,0,solo_firms
+99524,la primavera,2021-06,13,0,0,solo_firms
+99624,santa rosalia,2021-06,3,0,0,solo_firms
+99773,cumaribo,2021-06,18,1,1,ambos
+99001,puerto carreno,2021-07,5,0,0,solo_firms
+99524,la primavera,2021-07,13,0,0,solo_firms
+99624,santa rosalia,2021-07,1,0,0,solo_firms
+99773,cumaribo,2021-07,17,0,0,solo_firms
+99001,puerto carreno,2021-08,7,0,0,solo_firms
+99524,la primavera,2021-08,25,0,0,solo_firms
+99624,santa rosalia,2021-08,5,0,0,solo_firms
+99773,cumaribo,2021-08,33,0,0,solo_firms
+99001,puerto carreno,2021-09,12,0,0,solo_firms
+99524,la primavera,2021-09,30,0,0,solo_firms
+99624,santa rosalia,2021-09,8,0,0,solo_firms
+99773,cumaribo,2021-09,61,2,2,ambos
+99001,puerto carreno,2021-10,9,0,0,solo_firms
+99524,la primavera,2021-10,43,0,0,solo_firms
+99624,santa rosalia,2021-10,3,0,0,solo_firms
+99773,cumaribo,2021-10,93,0,0,solo_firms
+99001,puerto carreno,2021-11,35,0,0,solo_firms
+99524,la primavera,2021-11,66,0,0,solo_firms
+99624,santa rosalia,2021-11,24,0,0,solo_firms
+99773,cumaribo,2021-11,161,0,0,solo_firms
+99001,puerto carreno,2021-12,52,3,3,ambos
+99524,la primavera,2021-12,61,0,0,solo_firms
+99624,santa rosalia,2021-12,18,0,0,solo_firms
+99773,cumaribo,2021-12,163,1,1,ambos
+99001,puerto carreno,2022-01,69,7,7,ambos
+99524,la primavera,2022-01,104,0,0,solo_firms
+99624,santa rosalia,2022-01,27,0,0,solo_firms
+99773,cumaribo,2022-01,327,2,2,ambos
+99001,puerto carreno,2022-02,28,8,8,ambos
+99524,la primavera,2022-02,52,2,0,ambos
+99624,santa rosalia,2022-02,23,0,0,solo_firms
+99773,cumaribo,2022-02,182,1,0,ambos
+99001,puerto carreno,2022-03,33,1,1,ambos
+99524,la primavera,2022-03,44,0,0,solo_firms
+99624,santa rosalia,2022-03,11,0,0,solo_firms
+99773,cumaribo,2022-03,57,1,0,ambos
+99001,puerto carreno,2022-04,13,0,0,solo_firms
+99524,la primavera,2022-04,25,0,0,solo_firms
+99624,santa rosalia,2022-04,8,0,0,solo_firms
+99773,cumaribo,2022-04,37,0,0,solo_firms
+99001,puerto carreno,2022-05,4,0,0,solo_firms
+99524,la primavera,2022-05,16,0,0,solo_firms
+99624,santa rosalia,2022-05,3,0,0,solo_firms
+99773,cumaribo,2022-05,14,0,0,solo_firms
+99001,puerto carreno,2022-06,3,0,0,solo_firms
+99524,la primavera,2022-06,19,0,0,solo_firms
+99624,santa rosalia,2022-06,4,0,0,solo_firms
+99773,cumaribo,2022-06,20,0,0,solo_firms
+99001,puerto carreno,2022-07,5,0,0,solo_firms
+99524,la primavera,2022-07,12,0,0,solo_firms
+99624,santa rosalia,2022-07,6,0,0,solo_firms
+99773,cumaribo,2022-07,10,0,0,solo_firms
+99001,puerto carreno,2022-08,11,0,0,solo_firms
+99524,la primavera,2022-08,26,0,0,solo_firms
+99624,santa rosalia,2022-08,14,0,0,solo_firms
+99773,cumaribo,2022-08,34,0,0,solo_firms
+99001,puerto carreno,2022-09,9,0,0,solo_firms
+99524,la primavera,2022-09,28,0,0,solo_firms
+99624,santa rosalia,2022-09,11,0,0,solo_firms
+99773,cumaribo,2022-09,60,1,0,ambos
+99001,puerto carreno,2022-10,10,0,0,solo_firms
+99524,la primavera,2022-10,31,0,0,solo_firms
+99624,santa rosalia,2022-10,13,0,0,solo_firms
+99773,cumaribo,2022-10,67,0,0,solo_firms
+99001,puerto carreno,2022-11,20,0,0,solo_firms
+99524,la primavera,2022-11,55,0,0,solo_firms
+99624,santa rosalia,2022-11,14,0,0,solo_firms
+99773,cumaribo,2022-11,133,0,0,solo_firms
+99001,puerto carreno,2022-12,45,0,0,solo_firms
+99524,la primavera,2022-12,96,0,0,solo_firms
+99624,santa rosalia,2022-12,25,0,0,solo_firms
+99773,cumaribo,2022-12,246,1,1,ambos
+99001,puerto carreno,2023-01,46,1,1,ambos
+99524,la primavera,2023-01,71,2,2,ambos
+99624,santa rosalia,2023-01,23,0,0,solo_firms
+99773,cumaribo,2023-01,188,1,1,ambos
+99001,puerto carreno,2023-02,24,2,2,ambos
+99524,la primavera,2023-02,71,6,6,ambos
+99624,santa rosalia,2023-02,19,0,0,solo_firms
+99773,cumaribo,2023-02,217,1,1,ambos
+99001,puerto carreno,2023-03,51,4,4,ambos
+99524,la primavera,2023-03,51,1,1,ambos
+99624,santa rosalia,2023-03,14,0,0,solo_firms
+99773,cumaribo,2023-03,116,1,1,ambos
+99001,puerto carreno,2023-04,14,0,0,solo_firms
+99524,la primavera,2023-04,24,0,0,solo_firms
+99624,santa rosalia,2023-04,7,0,0,solo_firms
+99773,cumaribo,2023-04,29,0,0,solo_firms
+99001,puerto carreno,2023-05,4,0,0,solo_firms
+99524,la primavera,2023-05,22,0,0,solo_firms
+99624,santa rosalia,2023-05,1,0,0,solo_firms
+99773,cumaribo,2023-05,20,0,0,solo_firms
+99001,puerto carreno,2023-06,8,0,0,solo_firms
+99524,la primavera,2023-06,21,0,0,solo_firms
+99624,santa rosalia,2023-06,2,0,0,solo_firms
+99773,cumaribo,2023-06,15,0,0,solo_firms
+99001,puerto carreno,2023-07,8,0,0,solo_firms
+99524,la primavera,2023-07,8,0,0,solo_firms
+99624,santa rosalia,2023-07,2,0,0,solo_firms
+99773,cumaribo,2023-07,17,0,0,solo_firms
+99001,puerto carreno,2023-08,11,0,0,solo_firms
+99524,la primavera,2023-08,27,0,0,solo_firms
+99624,santa rosalia,2023-08,4,0,0,solo_firms
+99773,cumaribo,2023-08,33,0,0,solo_firms
+99001,puerto carreno,2023-09,9,0,0,solo_firms
+99524,la primavera,2023-09,47,0,0,solo_firms
+99624,santa rosalia,2023-09,8,0,0,solo_firms
+99773,cumaribo,2023-09,70,0,0,solo_firms
+99001,puerto carreno,2023-10,5,0,0,solo_firms
+99524,la primavera,2023-10,27,0,0,solo_firms
+99624,santa rosalia,2023-10,6,0,0,solo_firms
+99773,cumaribo,2023-10,99,1,1,ambos
+99001,puerto carreno,2023-11,22,0,0,solo_firms
+99524,la primavera,2023-11,50,0,0,solo_firms
+99624,santa rosalia,2023-11,13,0,0,solo_firms
+99773,cumaribo,2023-11,129,0,0,solo_firms
+99001,puerto carreno,2023-12,34,0,0,solo_firms
+99524,la primavera,2023-12,54,0,0,solo_firms
+99624,santa rosalia,2023-12,11,0,0,solo_firms
+99773,cumaribo,2023-12,136,1,1,ambos
+99001,puerto carreno,2024-01,68,47,38,ambos
+99524,la primavera,2024-01,99,9,9,ambos
+99624,santa rosalia,2024-01,29,0,0,solo_firms
+99773,cumaribo,2024-01,308,3,3,ambos
+99001,puerto carreno,2024-02,25,21,20,ambos
+99524,la primavera,2024-02,35,0,0,solo_firms
+99624,santa rosalia,2024-02,21,0,0,solo_firms
+99773,cumaribo,2024-02,189,0,0,solo_firms
+99001,puerto carreno,2024-03,36,34,31,ambos
+99524,la primavera,2024-03,55,0,0,solo_firms
+99624,santa rosalia,2024-03,17,0,0,solo_firms
+99773,cumaribo,2024-03,102,0,0,solo_firms
+99001,puerto carreno,2024-04,16,16,14,ambos
+99524,la primavera,2024-04,34,2,2,ambos
+99624,santa rosalia,2024-04,15,0,0,solo_firms
+99773,cumaribo,2024-04,28,0,0,solo_firms
+99001,puerto carreno,2024-05,5,0,0,solo_firms
+99524,la primavera,2024-05,16,0,0,solo_firms
+99773,cumaribo,2024-05,13,0,0,solo_firms
+99001,puerto carreno,2024-06,9,0,0,solo_firms
+99524,la primavera,2024-06,15,0,0,solo_firms
+99624,santa rosalia,2024-06,2,0,0,solo_firms
+99773,cumaribo,2024-06,22,0,0,solo_firms
+99001,puerto carreno,2024-07,2,1,1,ambos
+99524,la primavera,2024-07,16,0,0,solo_firms
+99773,cumaribo,2024-07,13,0,0,solo_firms
+99001,puerto carreno,2024-08,14,1,1,ambos
+99524,la primavera,2024-08,48,0,0,solo_firms
+99624,santa rosalia,2024-08,5,0,0,solo_firms
+99773,cumaribo,2024-08,70,0,0,solo_firms
+99001,puerto carreno,2024-09,5,0,0,solo_firms
+99524,la primavera,2024-09,31,0,0,solo_firms
+99624,santa rosalia,2024-09,7,0,0,solo_firms
+99773,cumaribo,2024-09,68,0,0,solo_firms
+99001,puerto carreno,2024-10,18,2,2,ambos
+99524,la primavera,2024-10,62,0,0,solo_firms
+99624,santa rosalia,2024-10,15,0,0,solo_firms
+99773,cumaribo,2024-10,121,2,2,ambos
+99001,puerto carreno,2024-11,24,3,3,ambos
+99524,la primavera,2024-11,50,0,0,solo_firms
+99624,santa rosalia,2024-11,16,0,0,solo_firms
+99773,cumaribo,2024-11,80,1,1,ambos
+99001,puerto carreno,2024-12,29,22,21,ambos
+99524,la primavera,2024-12,70,2,2,ambos
+99624,santa rosalia,2024-12,17,0,0,solo_firms
+99773,cumaribo,2024-12,151,3,3,ambos
+20057,puerto carreno,2025-01,0,1,0,solo_oficial
+20132,puerto carreno,2025-01,0,1,0,solo_oficial
+20148,puerto carreno,2025-01,0,1,0,solo_oficial
+20149,puerto carreno,2025-01,0,1,0,solo_oficial
+20152,puerto carreno,2025-01,0,1,0,solo_oficial
+20153,puerto carreno,2025-01,0,1,0,solo_oficial
+20180,puerto carreno,2025-01,0,1,0,solo_oficial
+20181,puerto carreno,2025-01,0,1,0,solo_oficial
+20184,puerto carreno,2025-01,0,1,0,solo_oficial
+20198,puerto carreno,2025-01,0,1,0,solo_oficial
+20199,puerto carreno,2025-01,0,1,0,solo_oficial
+20200,puerto carreno,2025-01,0,1,0,solo_oficial
+20201,puerto carreno,2025-01,0,1,0,solo_oficial
+20203,puerto carreno,2025-01,0,1,0,solo_oficial
+20204,puerto carreno,2025-01,0,1,0,solo_oficial
+20228,puerto carreno,2025-01,0,1,0,solo_oficial
+20229,puerto carreno,2025-01,0,1,0,solo_oficial
+20230,puerto carreno,2025-01,0,1,0,solo_oficial
+20231,puerto carreno,2025-01,0,1,0,solo_oficial
+20234,puerto carreno,2025-01,0,1,0,solo_oficial
+20237,puerto carreno,2025-01,0,1,0,solo_oficial
+20238,puerto carreno,2025-01,0,1,0,solo_oficial
+20266,puerto carreno,2025-01,0,1,0,solo_oficial
+20267,puerto carreno,2025-01,0,1,0,solo_oficial
+20268,puerto carreno,2025-01,0,1,0,solo_oficial
+20270,puerto carreno,2025-01,0,1,0,solo_oficial
+20271,puerto carreno,2025-01,0,1,0,solo_oficial
+20284,cumaribo,2025-01,0,1,0,solo_oficial
+20285,puerto carreno,2025-01,0,1,0,solo_oficial
+20286,puerto carreno,2025-01,0,1,0,solo_oficial
+20291,puerto carreno,2025-01,0,1,0,solo_oficial
+20292,santa rosalia,2025-01,0,1,0,solo_oficial
+20307,puerto carreno,2025-01,0,1,0,solo_oficial
+20308,puerto carreno,2025-01,0,1,0,solo_oficial
+20317,puerto carreno,2025-01,0,1,0,solo_oficial
+20336,puerto carreno,2025-01,0,1,0,solo_oficial
+20337,puerto carreno,2025-01,0,1,0,solo_oficial
+20338,puerto carreno,2025-01,0,1,0,solo_oficial
+20339,puerto carreno,2025-01,0,1,0,solo_oficial
+20340,puerto carreno,2025-01,0,1,0,solo_oficial
+20356,puerto carreno,2025-01,0,1,0,solo_oficial
+20357,puerto carreno,2025-01,0,1,0,solo_oficial
+20359,santa rosalia,2025-01,0,1,0,solo_oficial
+20374,santa rosalia,2025-01,0,1,0,solo_oficial
+20398,puerto carreno,2025-01,0,1,0,solo_oficial
+20399,puerto carreno,2025-01,0,1,0,solo_oficial
+20400,la primavera,2025-01,0,1,0,solo_oficial
+20462,puerto carreno,2025-01,0,1,0,solo_oficial
+20463,puerto carreno,2025-01,0,1,0,solo_oficial
+20464,puerto carreno,2025-01,0,1,0,solo_oficial
+20465,puerto carreno,2025-01,0,1,0,solo_oficial
+20503,puerto carreno,2025-01,0,1,0,solo_oficial
+20540,puerto carreno,2025-01,0,1,0,solo_oficial
+20541,puerto carreno,2025-01,0,1,0,solo_oficial
+20582,puerto carreno,2025-01,0,1,0,solo_oficial
+20671,puerto carreno,2025-01,0,1,0,solo_oficial
+20711,puerto carreno,2025-01,0,1,0,solo_oficial
+20768,puerto carreno,2025-01,0,1,0,solo_oficial
+20778,puerto carreno,2025-01,0,1,0,solo_oficial
+99001,puerto carreno,2025-01,55,0,0,solo_firms
+99524,la primavera,2025-01,81,0,0,solo_firms
+99624,santa rosalia,2025-01,20,0,0,solo_firms
+99773,cumaribo,2025-01,208,0,0,solo_firms
+20802,puerto carreno,2025-02,0,1,0,solo_oficial
+20865,santa rosalia,2025-02,0,1,0,solo_oficial
+20888,puerto carreno,2025-02,0,1,0,solo_oficial
+20914,puerto carreno,2025-02,0,1,0,solo_oficial
+20962,puerto carreno,2025-02,0,1,0,solo_oficial
+20985,puerto carreno,2025-02,0,1,0,solo_oficial
+21003,puerto carreno,2025-02,0,1,0,solo_oficial
+21004,puerto carreno,2025-02,0,1,0,solo_oficial
+21016,santa rosalia,2025-02,0,1,0,solo_oficial
+21042,puerto carreno,2025-02,0,1,0,solo_oficial
+21044,puerto carreno,2025-02,0,1,0,solo_oficial
+21045,puerto carreno,2025-02,0,1,0,solo_oficial
+21073,puerto carreno,2025-02,0,1,0,solo_oficial
+21074,puerto carreno,2025-02,0,1,0,solo_oficial
+21075,puerto carreno,2025-02,0,1,0,solo_oficial
+21076,puerto carreno,2025-02,0,1,0,solo_oficial
+21106,cumaribo,2025-02,0,1,0,solo_oficial
+21194,cumaribo,2025-02,0,1,0,solo_oficial
+21227,puerto carreno,2025-02,0,1,0,solo_oficial
+21228,puerto carreno,2025-02,0,1,0,solo_oficial
+21258,puerto carreno,2025-02,0,1,0,solo_oficial
+21259,puerto carreno,2025-02,0,1,0,solo_oficial
+21260,puerto carreno,2025-02,0,1,0,solo_oficial
+21261,puerto carreno,2025-02,0,1,0,solo_oficial
+21305,puerto carreno,2025-02,0,1,0,solo_oficial
+21306,puerto carreno,2025-02,0,1,0,solo_oficial
+21311,santa rosalia,2025-02,0,1,0,solo_oficial
+21336,puerto carreno,2025-02,0,1,0,solo_oficial
+21338,puerto carreno,2025-02,0,1,0,solo_oficial
+21382,cumaribo,2025-02,0,1,0,solo_oficial
+21383,puerto carreno,2025-02,0,1,0,solo_oficial
+21384,puerto carreno,2025-02,0,1,0,solo_oficial
+21385,puerto carreno,2025-02,0,1,0,solo_oficial
+21386,puerto carreno,2025-02,0,1,0,solo_oficial
+21436,puerto carreno,2025-02,0,1,0,solo_oficial
+21437,puerto carreno,2025-02,0,1,0,solo_oficial
+21459,cumaribo,2025-02,0,1,0,solo_oficial
+21462,puerto carreno,2025-02,0,1,0,solo_oficial
+21585,puerto carreno,2025-02,0,1,0,solo_oficial
+99001,puerto carreno,2025-02,48,0,0,solo_firms
+99524,la primavera,2025-02,78,0,0,solo_firms
+99624,santa rosalia,2025-02,18,0,0,solo_firms
+99773,cumaribo,2025-02,201,0,0,solo_firms
+21631,puerto carreno,2025-03,0,1,0,solo_oficial
+21637,puerto carreno,2025-03,0,1,0,solo_oficial
+21670,puerto carreno,2025-03,0,1,0,solo_oficial
+21685,la primavera,2025-03,0,1,0,solo_oficial
+21686,cumaribo,2025-03,0,1,0,solo_oficial
+21712,puerto carreno,2025-03,0,1,0,solo_oficial
+21734,puerto carreno,2025-03,0,1,0,solo_oficial
+21781,cumaribo,2025-03,0,1,0,solo_oficial
+21800,puerto carreno,2025-03,0,1,0,solo_oficial
+21802,puerto carreno,2025-03,0,1,0,solo_oficial
+21823,puerto carreno,2025-03,0,1,0,solo_oficial
+21824,puerto carreno,2025-03,0,1,0,solo_oficial
+21825,puerto carreno,2025-03,0,1,0,solo_oficial
+21826,puerto carreno,2025-03,0,1,0,solo_oficial
+21899,puerto carreno,2025-03,0,1,0,solo_oficial
+21918,puerto carreno,2025-03,0,1,0,solo_oficial
+21920,puerto carreno,2025-03,0,1,0,solo_oficial
+21921,puerto carreno,2025-03,0,1,0,solo_oficial
+21922,puerto carreno,2025-03,0,1,0,solo_oficial
+21962,puerto carreno,2025-03,0,1,0,solo_oficial
+21966,la primavera,2025-03,0,1,0,solo_oficial
+22105,puerto carreno,2025-03,0,1,0,solo_oficial
+22107,puerto carreno,2025-03,0,1,0,solo_oficial
+22142,puerto carreno,2025-03,0,1,0,solo_oficial
+22163,puerto carreno,2025-03,0,1,0,solo_oficial
+22190,puerto carreno,2025-03,0,1,0,solo_oficial
+22210,puerto carreno,2025-03,0,1,0,solo_oficial
+22211,puerto carreno,2025-03,0,1,0,solo_oficial
+22255,puerto carreno,2025-03,0,1,0,solo_oficial
+22256,puerto carreno,2025-03,0,1,0,solo_oficial
+22266,puerto carreno,2025-03,0,1,0,solo_oficial
+99001,puerto carreno,2025-03,39,0,0,solo_firms
+99524,la primavera,2025-03,46,0,0,solo_firms
+99624,santa rosalia,2025-03,22,0,0,solo_firms
+99773,cumaribo,2025-03,134,0,0,solo_firms
+22366,puerto carreno,2025-04,0,1,0,solo_oficial
+22402,puerto carreno,2025-04,0,1,0,solo_oficial
+22403,puerto carreno,2025-04,0,1,0,solo_oficial
+22404,santa rosalia,2025-04,0,1,0,solo_oficial
+22848,la primavera,2025-04,0,1,0,solo_oficial
+99001,puerto carreno,2025-04,3,0,0,solo_firms
+99524,la primavera,2025-04,28,0,0,solo_firms
+99624,santa rosalia,2025-04,6,0,0,solo_firms
+99773,cumaribo,2025-04,27,0,0,solo_firms
+99001,puerto carreno,2025-05,10,0,0,solo_firms
+99524,la primavera,2025-05,41,0,0,solo_firms
+99624,santa rosalia,2025-05,5,0,0,solo_firms
+99773,cumaribo,2025-05,13,0,0,solo_firms
+99001,puerto carreno,2025-06,3,0,0,solo_firms
+99524,la primavera,2025-06,21,0,0,solo_firms
+99773,cumaribo,2025-06,21,0,0,solo_firms
+99001,puerto carreno,2025-07,5,0,0,solo_firms
+99524,la primavera,2025-07,21,0,0,solo_firms
+99624,santa rosalia,2025-07,3,0,0,solo_firms
+99773,cumaribo,2025-07,17,0,0,solo_firms
+99001,puerto carreno,2025-08,5,1,0,ambos
+99524,la primavera,2025-08,26,0,0,solo_firms
+99624,santa rosalia,2025-08,9,0,0,solo_firms
+99773,cumaribo,2025-08,50,1,0,ambos
+99001,puerto carreno,2025-09,9,0,0,solo_firms
+99524,la primavera,2025-09,41,0,0,solo_firms
+99624,santa rosalia,2025-09,7,0,0,solo_firms
+99773,cumaribo,2025-09,86,1,0,ambos
+99001,puerto carreno,2025-10,5,1,0,ambos
+99524,la primavera,2025-10,26,0,0,solo_firms
+99624,santa rosalia,2025-10,10,0,0,solo_firms
+99773,cumaribo,2025-10,60,1,0,ambos
+99001,puerto carreno,2025-11,19,1,0,ambos
+99524,la primavera,2025-11,50,0,0,solo_firms
+99624,santa rosalia,2025-11,13,1,0,ambos
+99773,cumaribo,2025-11,92,0,0,solo_firms
+99001,puerto carreno,2025-12,26,8,0,ambos
+99524,la primavera,2025-12,75,0,0,solo_firms
+99624,santa rosalia,2025-12,26,1,0,ambos
+99773,cumaribo,2025-12,165,0,0,solo_firms

@@ -1,0 +1,15 @@
+split,model,auc_pr_bootstrap_completo,auc_pr_corridas,diferencia
+test,unet,0.6706,0.6706,0.0
+test,deeplab,0.631,0.631,0.0
+test,segformer,0.6268,0.6268,0.0
+test,prithvi,0.6551,0.6551,0.0
+test,prithvi_cong,0.6449,0.6449,0.0
+test,clay,0.6294,0.6294,0.0
+test,burnscars,0.3511,0.3511,0.0
+val,unet,0.4742,0.4742,0.0
+val,deeplab,0.4495,0.4495,0.0
+val,segformer,0.4387,0.4387,0.0
+val,prithvi,0.4991,0.4991,0.0
+val,prithvi_cong,0.4824,0.4825,-0.0001
+val,clay,0.4561,0.4564,-0.0003
+val,burnscars,0.2007,0.2007,0.0

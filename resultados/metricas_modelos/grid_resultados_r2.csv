@@ -1,0 +1,5 @@
+model,config_id,lr,batch_size,w_dice,weight_decay,warmup_epochs,epochs,patience,semilla,params_M,best_epoch,val_iou_best,val_auc_pr,val_auc_roc,val_f1,val_precision,val_recall,test_iou,test_f1,test_precision,test_recall,test_auc_pr,test_auc_roc,duracion_min,loss,dice_modo,seleccion,muestreo,umbral_val,val_iou_umbral,val_f1_umbral,test_iou_umbral,test_f1_umbral
+unet,G3,0.0006,16,0.5,0.0001,0,100,15,42,24.45,54,0.3273,0.489,0.9584,0.4931,0.449,0.5469,0.4698,0.6393,0.5851,0.7045,0.6727,0.9743,115.8,Dice+Focal,lote,auc_pr,uniforme,0.438,0.3276,0.4935,0.4693,0.6388
+unet,G1,0.0006,16,0.5,0.0001,0,100,15,42,24.45,28,0.3112,0.4656,0.947,0.4746,0.3612,0.6921,0.4492,0.62,0.5088,0.7932,0.6443,0.9672,72.3,Dice+BCE,imagen,auc_pr,uniforme,0.787,0.3257,0.4914,0.4587,0.6289
+unet,G4,0.0006,16,0.5,0.0001,0,100,15,42,24.45,66,0.3293,0.4577,0.9374,0.4955,0.4424,0.563,0.4632,0.6331,0.5831,0.6925,0.6404,0.9611,125.4,Dice+BCE,imagen,auc_pr,ponderado,0.453,0.3295,0.4957,0.4637,0.6336
+unet,G2,0.0006,16,0.5,0.0001,0,100,15,42,24.45,2,0.2144,0.2501,0.9334,0.3531,0.2677,0.5186,0.3217,0.4868,0.4334,0.5553,0.4119,0.9516,30.4,Lovasz+BCE,imagen,auc_pr,uniforme,0.5,0.2144,0.3531,0.3217,0.4868

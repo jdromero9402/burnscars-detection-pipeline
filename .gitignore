@@ -1,0 +1,29 @@
+# Trazabilidad del clustering: hotspots_evento.csv repite la tabla de ~280k
+# hotspots con su evento_id (~56 MB por combinación de parámetros). Se regenera
+# con codigo/2_firms/4_agrupar_eventos.py (o 4b_barrido_parametros.py barrido).
+/datos/procesados/eventos/**/hotspots_evento.csv
+
+# Imágenes y teselas del dataset (GeoTIFF pesados: se bajan de Zenodo o se
+# regeneran desde GEE)
+/datos/procesados/imagenes_eventos/**
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Entrenamiento (pesos y corridas: se generan en Colab; los finales están en Zenodo)
+runs/
+/pesos/
+*.pt
+
+# Intermedios de FIRMS: se regeneran con codigo/2_firms/1-3 desde datos/crudos/
+/datos/intermedios/
+
+# Configuración local de herramientas y material de terceros
+.claude/settings.local.json
+/docs/state_of_art/
+
+# Paquetes, logs y archivos auxiliares de GDAL/QGIS
+*.zip
+*.log
+*.aux.xml

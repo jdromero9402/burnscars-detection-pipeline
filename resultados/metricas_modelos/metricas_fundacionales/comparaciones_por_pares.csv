@@ -1,0 +1,21 @@
+par,métrica,etapa,A,B,Δ (A − B),desv. máx.,lectura
+prithvi − unet,val_auc_pr,val (decide),0.4991 ± 0.0019,0.4742 ± 0.0041,0.0249,0.0041,prithvi mejor
+prithvi − unet,val_iou_umbral,val (decide),0.3388 ± 0.0014,0.3189 ± 0.0040,0.0198,0.004,prithvi mejor
+prithvi − unet,test_auc_pr,test (reporte),0.6551 ± 0.0059,0.6706 ± 0.0114,-0.0155,0.0114,unet mejor
+prithvi − unet,test_iou_umbral,test (reporte),0.4555 ± 0.0062,0.4633 ± 0.0099,-0.0078,0.0099,empate (dentro del ruido)
+prithvi − unet,test_f1_umbral,test (reporte),0.6259 ± 0.0059,0.6332 ± 0.0092,-0.0073,0.0092,empate (dentro del ruido)
+clay − prithvi_cong,val_auc_pr,val (decide),0.4564 ± 0.0034,0.4825 ± 0.0066,-0.0261,0.0066,prithvi_cong mejor
+clay − prithvi_cong,val_iou_umbral,val (decide),0.3100 ± 0.0015,0.3221 ± 0.0029,-0.0121,0.0029,prithvi_cong mejor
+clay − prithvi_cong,test_auc_pr,test (reporte),0.6294 ± 0.0036,0.6449 ± 0.0030,-0.0155,0.0036,prithvi_cong mejor
+clay − prithvi_cong,test_iou_umbral,test (reporte),0.4325 ± 0.0008,0.4443 ± 0.0023,-0.0117,0.0023,prithvi_cong mejor
+clay − prithvi_cong,test_f1_umbral,test (reporte),0.6039 ± 0.0008,0.6152 ± 0.0023,-0.0113,0.0023,prithvi_cong mejor
+clay − unet,val_auc_pr,val (decide),0.4564 ± 0.0034,0.4742 ± 0.0041,-0.0178,0.0041,unet mejor
+clay − unet,val_iou_umbral,val (decide),0.3100 ± 0.0015,0.3189 ± 0.0040,-0.009,0.004,unet mejor
+clay − unet,test_auc_pr,test (reporte),0.6294 ± 0.0036,0.6706 ± 0.0114,-0.0412,0.0114,unet mejor
+clay − unet,test_iou_umbral,test (reporte),0.4325 ± 0.0008,0.4633 ± 0.0099,-0.0308,0.0099,unet mejor
+clay − unet,test_f1_umbral,test (reporte),0.6039 ± 0.0008,0.6332 ± 0.0092,-0.0293,0.0092,unet mejor
+prithvi − prithvi_cong,val_auc_pr,val (decide),0.4991 ± 0.0019,0.4825 ± 0.0066,0.0166,0.0066,prithvi mejor
+prithvi − prithvi_cong,val_iou_umbral,val (decide),0.3388 ± 0.0014,0.3221 ± 0.0029,0.0167,0.0029,prithvi mejor
+prithvi − prithvi_cong,test_auc_pr,test (reporte),0.6551 ± 0.0059,0.6449 ± 0.0030,0.0102,0.0059,prithvi mejor
+prithvi − prithvi_cong,test_iou_umbral,test (reporte),0.4555 ± 0.0062,0.4443 ± 0.0023,0.0112,0.0062,prithvi mejor
+prithvi − prithvi_cong,test_f1_umbral,test (reporte),0.6259 ± 0.0059,0.6152 ± 0.0023,0.0107,0.0059,prithvi mejor

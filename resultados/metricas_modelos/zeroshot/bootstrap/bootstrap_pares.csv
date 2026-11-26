@@ -1,0 +1,73 @@
+split,variante,par,a,b,metrica,delta,ic95_inf,ic95_sup,error_estandar,p_a_mayor,lectura
+test,media_semillas,prithvi − unet,prithvi,unet,auc_pr,-0.01548,-0.02986,-0.001,0.00739,0.0175,unet mejor
+test,media_semillas,prithvi − unet,prithvi,unet,iou_umbral,-0.00782,-0.0171,0.00242,0.00492,0.059,no concluyente (el IC cruza 0)
+test,media_semillas,prithvi_cong − unet,prithvi_cong,unet,auc_pr,-0.02569,-0.03886,-0.01282,0.00652,0.0,unet mejor
+test,media_semillas,prithvi_cong − unet,prithvi_cong,unet,iou_umbral,-0.01906,-0.02747,-0.0111,0.00411,0.0,unet mejor
+test,media_semillas,clay − unet,clay,unet,auc_pr,-0.04119,-0.05653,-0.02692,0.00748,0.0,unet mejor
+test,media_semillas,clay − unet,clay,unet,iou_umbral,-0.03077,-0.03975,-0.02203,0.00452,0.0,unet mejor
+test,media_semillas,deeplab − unet,deeplab,unet,auc_pr,-0.03962,-0.04881,-0.03112,0.00447,0.0,unet mejor
+test,media_semillas,deeplab − unet,deeplab,unet,iou_umbral,-0.03139,-0.0383,-0.0244,0.00354,0.0,unet mejor
+test,media_semillas,segformer − unet,segformer,unet,auc_pr,-0.04382,-0.0568,-0.03141,0.0065,0.0,unet mejor
+test,media_semillas,segformer − unet,segformer,unet,iou_umbral,-0.03388,-0.04347,-0.02464,0.00479,0.0,unet mejor
+test,media_semillas,clay − prithvi_cong,clay,prithvi_cong,auc_pr,-0.0155,-0.02588,-0.00461,0.00551,0.002,prithvi_cong mejor
+test,media_semillas,clay − prithvi_cong,clay,prithvi_cong,iou_umbral,-0.01171,-0.01809,-0.00476,0.00338,0.0,prithvi_cong mejor
+test,media_semillas,prithvi − prithvi_cong,prithvi,prithvi_cong,auc_pr,0.01021,-0.00252,0.02307,0.00653,0.9405,no concluyente (el IC cruza 0)
+test,media_semillas,prithvi − prithvi_cong,prithvi,prithvi_cong,iou_umbral,0.01124,0.00423,0.01815,0.00358,0.999,prithvi mejor
+test,media_semillas,burnscars − unet,burnscars,unet,auc_pr,-0.31949,-0.356,-0.28344,0.0189,0.0,unet mejor
+test,media_semillas,burnscars − unet,burnscars,unet,iou_umbral,-0.18498,-0.20482,-0.16456,0.01014,0.0,unet mejor
+test,media_semillas,prithvi − burnscars,prithvi,burnscars,auc_pr,0.30401,0.26645,0.34076,0.01913,1.0,prithvi mejor
+test,media_semillas,prithvi − burnscars,prithvi,burnscars,iou_umbral,0.17715,0.15835,0.19717,0.00993,1.0,prithvi mejor
+test,semilla_al_azar,prithvi − unet,prithvi,unet,auc_pr,-0.01548,-0.03981,0.01313,0.01343,0.1275,no concluyente (el IC cruza 0)
+test,semilla_al_azar,prithvi − unet,prithvi,unet,iou_umbral,-0.00782,-0.02765,0.01433,0.01114,0.2385,no concluyente (el IC cruza 0)
+test,semilla_al_azar,prithvi_cong − unet,prithvi_cong,unet,auc_pr,-0.02569,-0.04672,-0.00088,0.01247,0.02,unet mejor
+test,semilla_al_azar,prithvi_cong − unet,prithvi_cong,unet,iou_umbral,-0.01906,-0.03419,-0.00059,0.00956,0.0195,unet mejor
+test,semilla_al_azar,clay − unet,clay,unet,auc_pr,-0.04119,-0.06424,-0.01458,0.01302,0.0005,unet mejor
+test,semilla_al_azar,clay − unet,clay,unet,iou_umbral,-0.03077,-0.04629,-0.01077,0.00964,0.0,unet mejor
+test,semilla_al_azar,deeplab − unet,deeplab,unet,auc_pr,-0.03962,-0.06378,-0.01401,0.01342,0.0,unet mejor
+test,semilla_al_azar,deeplab − unet,deeplab,unet,iou_umbral,-0.03139,-0.04865,-0.0108,0.01046,0.001,unet mejor
+test,semilla_al_azar,segformer − unet,segformer,unet,auc_pr,-0.04382,-0.07318,-0.01404,0.01521,0.0005,unet mejor
+test,semilla_al_azar,segformer − unet,segformer,unet,iou_umbral,-0.03388,-0.05231,-0.01349,0.01061,0.0005,unet mejor
+test,semilla_al_azar,clay − prithvi_cong,clay,prithvi_cong,auc_pr,-0.0155,-0.03099,0.00034,0.00827,0.03,no concluyente (el IC cruza 0)
+test,semilla_al_azar,clay − prithvi_cong,clay,prithvi_cong,iou_umbral,-0.01171,-0.02101,-0.00244,0.00474,0.006,prithvi_cong mejor
+test,semilla_al_azar,prithvi − prithvi_cong,prithvi,prithvi_cong,auc_pr,0.01021,-0.00824,0.02885,0.00965,0.854,no concluyente (el IC cruza 0)
+test,semilla_al_azar,prithvi − prithvi_cong,prithvi,prithvi_cong,iou_umbral,0.01124,-0.00207,0.02391,0.007,0.9395,no concluyente (el IC cruza 0)
+test,semilla_al_azar,burnscars − unet,burnscars,unet,auc_pr,-0.31949,-0.36021,-0.27615,0.02163,0.0,unet mejor
+test,semilla_al_azar,burnscars − unet,burnscars,unet,iou_umbral,-0.18498,-0.20992,-0.15921,0.01304,0.0,unet mejor
+test,semilla_al_azar,prithvi − burnscars,prithvi,burnscars,auc_pr,0.30401,0.26484,0.34255,0.02006,1.0,prithvi mejor
+test,semilla_al_azar,prithvi − burnscars,prithvi,burnscars,iou_umbral,0.17715,0.15531,0.20017,0.01142,1.0,prithvi mejor
+val,media_semillas,prithvi − unet,prithvi,unet,auc_pr,0.02487,0.00572,0.04751,0.01069,0.996,prithvi mejor
+val,media_semillas,prithvi − unet,prithvi,unet,iou_umbral,0.0198,0.00858,0.03351,0.00636,1.0,prithvi mejor
+val,media_semillas,prithvi_cong − unet,prithvi_cong,unet,auc_pr,0.00825,-0.01649,0.03572,0.01353,0.727,no concluyente (el IC cruza 0)
+val,media_semillas,prithvi_cong − unet,prithvi_cong,unet,iou_umbral,0.00315,-0.01115,0.01779,0.00736,0.66,no concluyente (el IC cruza 0)
+val,media_semillas,clay − unet,clay,unet,auc_pr,-0.01813,-0.03522,-0.00141,0.00856,0.016,unet mejor
+val,media_semillas,clay − unet,clay,unet,iou_umbral,-0.00898,-0.01931,0.00168,0.0054,0.051,no concluyente (el IC cruza 0)
+val,media_semillas,deeplab − unet,deeplab,unet,auc_pr,-0.02469,-0.03712,-0.01161,0.00639,0.0,unet mejor
+val,media_semillas,deeplab − unet,deeplab,unet,iou_umbral,-0.01671,-0.02503,-0.00728,0.00451,0.0005,unet mejor
+val,media_semillas,segformer − unet,segformer,unet,auc_pr,-0.03549,-0.05502,-0.01489,0.01026,0.0,unet mejor
+val,media_semillas,segformer − unet,segformer,unet,iou_umbral,-0.01963,-0.0307,-0.0075,0.00583,0.0005,unet mejor
+val,media_semillas,clay − prithvi_cong,clay,prithvi_cong,auc_pr,-0.02638,-0.04658,-0.0071,0.01027,0.002,prithvi_cong mejor
+val,media_semillas,clay − prithvi_cong,clay,prithvi_cong,iou_umbral,-0.01213,-0.02285,-0.00034,0.0059,0.0205,prithvi_cong mejor
+val,media_semillas,prithvi − prithvi_cong,prithvi,prithvi_cong,auc_pr,0.01662,-0.00183,0.03707,0.0101,0.955,no concluyente (el IC cruza 0)
+val,media_semillas,prithvi − prithvi_cong,prithvi,prithvi_cong,iou_umbral,0.01665,0.00756,0.02648,0.0048,1.0,prithvi mejor
+val,media_semillas,burnscars − unet,burnscars,unet,auc_pr,-0.27351,-0.30927,-0.2366,0.01845,0.0,unet mejor
+val,media_semillas,burnscars − unet,burnscars,unet,iou_umbral,-0.14942,-0.16885,-0.12894,0.01053,0.0,unet mejor
+val,media_semillas,prithvi − burnscars,prithvi,burnscars,auc_pr,0.29838,0.26418,0.33325,0.01788,1.0,prithvi mejor
+val,media_semillas,prithvi − burnscars,prithvi,burnscars,iou_umbral,0.16922,0.1511,0.1878,0.00958,1.0,prithvi mejor
+val,semilla_al_azar,prithvi − unet,prithvi,unet,auc_pr,0.02487,0.00226,0.05,0.01235,0.9855,prithvi mejor
+val,semilla_al_azar,prithvi − unet,prithvi,unet,iou_umbral,0.0198,0.00528,0.03587,0.00782,0.996,prithvi mejor
+val,semilla_al_azar,prithvi_cong − unet,prithvi_cong,unet,auc_pr,0.00825,-0.02084,0.04098,0.01586,0.686,no concluyente (el IC cruza 0)
+val,semilla_al_azar,prithvi_cong − unet,prithvi_cong,unet,iou_umbral,0.00315,-0.01392,0.02249,0.00917,0.617,no concluyente (el IC cruza 0)
+val,semilla_al_azar,clay − unet,clay,unet,auc_pr,-0.01813,-0.03994,0.00456,0.01115,0.0595,no concluyente (el IC cruza 0)
+val,semilla_al_azar,clay − unet,clay,unet,iou_umbral,-0.00898,-0.02251,0.00543,0.00717,0.1135,no concluyente (el IC cruza 0)
+val,semilla_al_azar,deeplab − unet,deeplab,unet,auc_pr,-0.02469,-0.0452,-0.0037,0.01058,0.0075,unet mejor
+val,semilla_al_azar,deeplab − unet,deeplab,unet,iou_umbral,-0.01671,-0.02983,-0.00336,0.0069,0.0075,unet mejor
+val,semilla_al_azar,segformer − unet,segformer,unet,auc_pr,-0.03549,-0.06186,-0.00603,0.01429,0.0085,unet mejor
+val,semilla_al_azar,segformer − unet,segformer,unet,iou_umbral,-0.01963,-0.0341,-0.00348,0.00793,0.011,unet mejor
+val,semilla_al_azar,clay − prithvi_cong,clay,prithvi_cong,auc_pr,-0.02638,-0.05085,-0.00164,0.01269,0.019,prithvi_cong mejor
+val,semilla_al_azar,clay − prithvi_cong,clay,prithvi_cong,iou_umbral,-0.01213,-0.02659,0.00167,0.00724,0.05,no concluyente (el IC cruza 0)
+val,semilla_al_azar,prithvi − prithvi_cong,prithvi,prithvi_cong,auc_pr,0.01662,-0.0062,0.0414,0.01218,0.928,no concluyente (el IC cruza 0)
+val,semilla_al_azar,prithvi − prithvi_cong,prithvi,prithvi_cong,iou_umbral,0.01665,0.00514,0.02872,0.0062,0.998,prithvi mejor
+val,semilla_al_azar,burnscars − unet,burnscars,unet,auc_pr,-0.27351,-0.3109,-0.2353,0.01951,0.0,unet mejor
+val,semilla_al_azar,burnscars − unet,burnscars,unet,iou_umbral,-0.14942,-0.17129,-0.12662,0.01137,0.0,unet mejor
+val,semilla_al_azar,prithvi − burnscars,prithvi,burnscars,auc_pr,0.29838,0.26303,0.33321,0.01824,1.0,prithvi mejor
+val,semilla_al_azar,prithvi − burnscars,prithvi,burnscars,iou_umbral,0.16922,0.15002,0.18874,0.00985,1.0,prithvi mejor

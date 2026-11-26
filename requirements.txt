@@ -1,0 +1,13 @@
+# Pipeline local (etapas 1-4: fuentes oficiales, FIRMS, Earth Engine y teselado).
+# Versiones con las que se corrió la tesis, en Python 3.14.
+pandas==3.0.3
+numpy==2.4.6
+geopandas==1.1.4
+shapely==2.1.2
+pyogrio==0.13.0
+pyproj==3.7.2
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.9
+rasterio==1.5.1
+earthengine-api==1.7.41

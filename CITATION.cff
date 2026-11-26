@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Si usas este código, el dataset o los pesos, cita la tesis."
+title: "Detección de áreas quemadas en el Vichada: modelos de aprendizaje profundo tradicionales frente a modelos fundacionales geoespaciales"
+type: software
+authors:
+  - family-names: "Romero Melo"
+    given-names: "Jesus"
+license: MIT
+repository-code: "https://github.com/jdromero9402/burnscars-detection-pipeline"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24594598"
+    description: "Dataset (Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.24566650"
+    description: "Pesos de los modelos finales (Zenodo, todas las versiones)"
+keywords:
+  - burned area
+  - remote sensing
+  - HLS
+  - FIRMS
+  - Prithvi-EO-2.0
+  - semantic segmentation
+preferred-citation:
+  type: thesis
+  thesis-type: "Tesis de maestría"
+  title: "Detección de áreas quemadas en el Vichada: modelos de aprendizaje profundo tradicionales frente a modelos fundacionales geoespaciales"
+  authors:
+    - family-names: "Romero Melo"
+      given-names: "Jesus"
+  institution:
+    name: "Pontificia Universidad Javeriana"
+  year: 2026

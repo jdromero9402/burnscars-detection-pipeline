@@ -1,0 +1,11 @@
+par,metrica,semillas,delta,desv,p,lectura
+prithvi_meta − prithvi,val_auc_pr,3,0.0019,0.0033,0.427,empate
+prithvi_meta − prithvi,val_iou_umbral,3,0.0032,0.0009,0.023,mejor con metadatos
+prithvi_meta − prithvi,test_auc_pr,3,0.007,0.0028,0.048,mejor con metadatos
+prithvi_meta − prithvi,test_iou_umbral,3,0.0062,0.0043,0.128,mejor con metadatos
+prithvi_meta − prithvi,test_f1_umbral,3,0.0059,0.0041,0.129,mejor con metadatos
+prithvi_cong_meta − prithvi_cong,val_auc_pr,3,-0.0027,0.0028,0.235,empate
+prithvi_cong_meta − prithvi_cong,val_iou_umbral,3,-0.002,0.003,0.372,empate
+prithvi_cong_meta − prithvi_cong,test_auc_pr,3,-0.0009,0.0004,0.06,peor con metadatos
+prithvi_cong_meta − prithvi_cong,test_iou_umbral,3,-0.0026,0.0043,0.4,empate
+prithvi_cong_meta − prithvi_cong,test_f1_umbral,3,-0.0025,0.0042,0.406,empate

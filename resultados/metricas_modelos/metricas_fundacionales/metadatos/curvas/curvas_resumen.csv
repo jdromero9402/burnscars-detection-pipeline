@@ -1,0 +1,13 @@
+modelo,semilla,epochs,best_epoch,val_auc_pr_best,train_loss_best,val_loss_best,val_loss_min,epoch_val_loss_min
+Prithvi-EO-2.0,42,45,30,0.5013,0.1617,0.3377,0.3335,45
+Prithvi-EO-2.0,7,57,42,0.4977,0.1498,0.3386,0.3346,52
+Prithvi-EO-2.0,123,50,35,0.4983,0.1539,0.3354,0.3326,44
+Prithvi-EO-2.0 + metadatos,42,60,45,0.5008,0.1462,0.3356,0.3308,54
+Prithvi-EO-2.0 + metadatos,7,66,51,0.4982,0.142,0.3318,0.3318,51
+Prithvi-EO-2.0 + metadatos,123,70,55,0.504,0.1394,0.3323,0.3283,43
+Prithvi-EO-2.0 (congelado),42,35,20,0.4869,0.2038,0.344,0.3394,28
+Prithvi-EO-2.0 (congelado),7,41,26,0.4749,0.1939,0.3468,0.3405,38
+Prithvi-EO-2.0 (congelado),123,33,18,0.4856,0.2082,0.3427,0.3424,30
+Prithvi-EO-2.0 congelado + metadatos,42,35,20,0.481,0.2047,0.3481,0.3408,27
+Prithvi-EO-2.0 congelado + metadatos,7,35,20,0.4741,0.2036,0.351,0.3399,34
+Prithvi-EO-2.0 congelado + metadatos,123,32,17,0.4842,0.2104,0.3448,0.3403,30

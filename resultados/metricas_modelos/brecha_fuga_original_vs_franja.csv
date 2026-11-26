@@ -1,0 +1,10 @@
+model,definicion,auc_pr (original),auc_pr (franja),iou_umbral (original),iou_umbral (franja)
+deeplab,cicatriz,0.1208,0.1173,0.0942,0.0818
+deeplab,principal,0.0999,0.093,0.0656,0.0481
+deeplab,territorio,0.0738,0.0763,0.0586,0.0559
+segformer,cicatriz,0.1258,0.1048,0.0971,0.0775
+segformer,principal,0.0786,0.0847,0.0562,0.053
+segformer,territorio,0.0733,0.0613,0.0676,0.0526
+unet,cicatriz,0.1078,0.1117,0.0899,0.0952
+unet,principal,0.0921,0.0867,0.0561,0.0543
+unet,territorio,0.0766,0.0802,0.0588,0.0616

@@ -1,0 +1,1290 @@
+evento_id,procesado,razon,hectareas,cobertura_post,cobertura_dnbr
+evento_0542,No,Cobertura insuficiente,0.00,0.913,0.263
+evento_1283,No,Cobertura insuficiente,13.30,0.168,0.165
+evento_1640,No,Cobertura insuficiente,25.87,0.225,0.225
+evento_1883,No,Cobertura insuficiente,2.49,0.642,0.199
+evento_1882,No,Cobertura insuficiente,5.61,0.772,0.229
+evento_1892,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1928,No,Cobertura insuficiente,0.00,0.070,0.000
+evento_2059,No,Cobertura insuficiente,36.03,0.999,0.062
+evento_2166,No,Cobertura insuficiente,137.13,0.570,0.530
+evento_2921,No,Cobertura insuficiente,9.09,0.192,0.192
+evento_3943,Si,,1619.79,0.999,0.999
+evento_4041,Si,,1639.10,0.999,0.999
+evento_4231,Si,,1100.07,0.999,0.999
+evento_4300,No,Cobertura insuficiente,1473.46,0.706,0.706
+evento_4333,No,Cobertura insuficiente,105.19,0.899,0.899
+evento_4338,No,Cobertura insuficiente,39.89,0.390,0.390
+evento_5143,Si,,621.88,0.993,0.993
+evento_6325,Si,,866.76,0.999,0.999
+evento_7557,Si,,309.75,0.999,0.999
+evento_8328,Si,,1004.25,0.999,0.999
+evento_8679,Si,,557.28,0.999,0.999
+evento_9684,Si,,564.92,0.999,0.999
+evento_9886,Si,,167.01,0.999,0.999
+evento_10134,Si,,374.01,0.998,0.998
+evento_10389,Si,,1664.41,0.999,0.999
+evento_11236,Si,,30.46,0.944,0.944
+evento_12206,Si,,972.11,0.999,0.999
+evento_0015,No,Cobertura insuficiente,193.24,0.473,0.465
+evento_0067,No,Cobertura insuficiente,71.87,0.016,0.016
+evento_0136,No,Cobertura insuficiente,513.15,0.459,0.451
+evento_0258,No,Cobertura insuficiente,2267.42,0.832,0.832
+evento_0336,No,Cobertura insuficiente,0.27,0.013,0.013
+evento_0440,No,Cobertura insuficiente,0.00,0.023,0.006
+evento_0742,No,Sin imagenes,0,,
+evento_0796,No,Cobertura insuficiente,821.08,0.925,0.609
+evento_1384,Si,,1429.91,0.999,0.999
+evento_1413,Si,,1388.29,0.999,0.999
+evento_1433,Si,,2908.32,0.999,0.998
+evento_1824,Si,,1632.97,0.999,0.999
+evento_1943,No,Cobertura insuficiente,0.00,0.569,0.000
+evento_1974,No,Cobertura insuficiente,0.80,0.098,0.039
+evento_2143,No,Cobertura insuficiente,892.72,0.846,0.800
+evento_2331,Si,,806.03,0.996,0.972
+evento_3738,Si,,1750.73,0.999,0.999
+evento_3818,Si,,2349.88,0.999,0.999
+evento_4006,Si,,195.83,0.999,0.999
+evento_4047,Si,,1237.58,0.999,0.999
+evento_4372,Si,,113.86,0.979,0.978
+evento_4374,Si,,402.52,0.980,0.980
+evento_4742,Si,,3912.81,0.999,0.999
+evento_4787,Si,,2116.46,0.999,0.999
+evento_4802,Si,,3925.95,0.999,0.999
+evento_4910,Si,,3046.08,0.999,0.999
+evento_5002,Si,,309.00,0.999,0.999
+evento_5003,Si,,873.01,0.999,0.999
+evento_5123,Si,,1315.11,0.999,0.999
+evento_5515,No,Cobertura insuficiente,786.40,0.890,0.890
+evento_5546,No,Cobertura insuficiente,31.04,0.314,0.108
+evento_5935,Si,,2163.68,0.999,0.999
+evento_6045,Si,,1912.87,0.999,0.999
+evento_6260,Si,,2205.16,0.999,0.999
+evento_6504,Si,,681.44,0.999,0.999
+evento_6645,Si,,767.11,0.999,0.999
+evento_6704,No,Cobertura insuficiente,4.63,0.835,0.835
+evento_7391,Si,,1030.61,0.999,0.999
+evento_7479,Si,,676.45,0.999,0.999
+evento_7617,Si,,54.06,1.000,1.000
+evento_8442,Si,,2413.90,0.999,0.999
+evento_8451,Si,,2436.79,0.999,0.999
+evento_8464,Si,,3753.63,0.999,0.999
+evento_8683,Si,,1906.29,1.000,1.000
+evento_8682,Si,,2173.92,0.999,0.999
+evento_8892,Si,,1948.40,0.999,0.999
+evento_9118,Si,,803.21,0.941,0.940
+evento_9326,Si,,1976.16,0.999,0.929
+evento_9620,Si,,2381.13,0.999,0.999
+evento_9825,Si,,2912.50,0.999,0.999
+evento_10160,Si,,967.55,0.991,0.991
+evento_10552,Si,,987.61,0.999,0.999
+evento_10845,Si,,1295.65,1.000,1.000
+evento_10896,Si,,272.48,0.999,0.999
+evento_11044,Si,,621.13,0.999,0.999
+evento_11401,No,Cobertura insuficiente,1683.62,0.982,0.895
+evento_12059,Si,,2939.20,0.999,0.999
+evento_12076,Si,,2503.05,0.999,0.999
+evento_0208,No,Cobertura insuficiente,143.95,0.961,0.220
+evento_0237,No,Sin imagenes,0,,
+evento_0255,Si,,842.31,0.999,0.904
+evento_0253,No,Cobertura insuficiente,1560.00,0.999,0.794
+evento_0316,No,Cobertura insuficiente,123.76,0.999,0.743
+evento_0331,No,Cobertura insuficiente,15.00,0.999,0.492
+evento_0449,Si,,529.28,0.999,0.983
+evento_0604,No,Cobertura insuficiente,17.83,0.130,0.116
+evento_1204,Si,,2904.55,0.999,0.989
+evento_2480,Si,,1701.30,0.999,0.998
+evento_2816,Si,,1800.75,0.999,0.997
+evento_2823,Si,,175.29,0.999,0.997
+evento_3471,Si,,485.18,0.999,0.991
+evento_3794,Si,,204.82,0.999,0.999
+evento_4038,Si,,802.25,0.999,0.999
+evento_4412,No,Cobertura insuficiente,0.00,0.211,0.000
+evento_4889,Si,,283.75,0.999,0.999
+evento_6132,Si,,1757.86,0.999,0.999
+evento_6506,Si,,139.59,0.999,0.999
+evento_7230,Si,,1701.56,0.999,0.999
+evento_7566,Si,,963.11,0.999,0.999
+evento_7643,Si,,6.13,0.970,0.970
+evento_8324,Si,,182.19,0.999,0.999
+evento_8656,Si,,865.93,0.999,0.998
+evento_9282,No,Cobertura insuficiente,706.53,1.000,0.847
+evento_10119,Si,,591.14,0.999,0.999
+evento_10123,Si,,243.19,0.998,0.998
+evento_10977,Si,,104.14,0.999,0.999
+evento_11312,No,Cobertura insuficiente,0.00,0.138,0.138
+evento_12793,Si,,701.98,0.999,0.999
+evento_0450,Si,,2629.84,0.999,0.999
+evento_2184,No,Cobertura insuficiente,312.64,0.403,0.358
+evento_2900,Si,,478.00,0.999,0.999
+evento_5374,Si,,3423.43,0.999,0.999
+evento_6276,Si,,2547.17,0.999,0.999
+evento_6799,No,Cobertura insuficiente,0.00,0.997,0.000
+evento_6894,Si,,760.43,0.962,0.948
+evento_7285,Si,,2192.16,0.999,0.999
+evento_7496,Si,,2008.67,0.999,0.999
+evento_7585,Si,,938.56,0.952,0.952
+evento_8201,Si,,4336.81,0.999,0.999
+evento_8512,Si,,3978.60,0.999,0.999
+evento_8795,Si,,299.76,0.978,0.978
+evento_9531,Si,,3403.12,0.999,0.999
+evento_0118,Si,,1080.19,0.999,0.999
+evento_0416,No,Cobertura insuficiente,0.00,0.053,0.003
+evento_0538,Si,,1134.37,0.999,0.999
+evento_0554,No,Cobertura insuficiente,34.99,0.999,0.030
+evento_0576,No,Cobertura insuficiente,0.00,0.827,0.000
+evento_0767,No,Sin imagenes,0,,
+evento_1224,Si,,1569.63,0.999,0.901
+evento_1488,No,Cobertura insuficiente,1196.00,0.810,0.810
+evento_1510,No,Cobertura insuficiente,126.21,0.412,0.294
+evento_1512,No,Cobertura insuficiente,309.33,0.807,0.806
+evento_1534,Si,,1241.63,0.977,0.973
+evento_1562,No,Cobertura insuficiente,263.71,0.550,0.550
+evento_1586,No,Cobertura insuficiente,5182.51,0.769,0.769
+evento_1771,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1802,Si,,155.10,0.949,0.938
+evento_1879,No,Cobertura insuficiente,4.78,0.047,0.025
+evento_2275,No,Cobertura insuficiente,706.50,0.989,0.683
+evento_2333,No,Cobertura insuficiente,300.45,0.561,0.343
+evento_2450,Si,,971.81,0.999,0.999
+evento_2750,No,Cobertura insuficiente,1389.17,0.999,0.839
+evento_2768,Si,,2374.80,0.999,0.999
+evento_2852,Si,,204.75,0.964,0.963
+evento_2914,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_3504,Si,,1279.23,0.999,0.997
+evento_3566,No,Cobertura insuficiente,959.17,0.766,0.765
+evento_3641,Si,,687.52,0.999,0.999
+evento_3772,Si,,1749.95,0.999,0.999
+evento_3798,No,Cobertura insuficiente,334.17,0.999,0.521
+evento_4262,Si,,373.12,0.999,0.999
+evento_4327,No,Cobertura insuficiente,22.49,0.098,0.098
+evento_4809,Si,,617.85,0.999,0.999
+evento_5025,Si,,3158.44,0.999,0.999
+evento_5057,Si,,762.27,0.999,0.999
+evento_5224,No,Cobertura insuficiente,186.82,0.729,0.729
+evento_5256,No,Cobertura insuficiente,513.70,0.727,0.727
+evento_5376,No,Cobertura insuficiente,2.85,0.360,0.360
+evento_5876,Si,,2108.01,0.999,0.970
+evento_5883,Si,,1200.92,0.999,0.993
+evento_6082,Si,,614.10,0.999,0.999
+evento_6140,Si,,685.38,0.999,0.999
+evento_6161,Si,,2254.41,0.999,0.999
+evento_6228,Si,,789.21,0.999,0.999
+evento_6270,Si,,1276.65,0.999,0.999
+evento_6302,Si,,2744.58,1.000,1.000
+evento_6324,Si,,776.83,0.999,0.999
+evento_6329,Si,,1468.72,0.999,0.999
+evento_6420,Si,,159.63,0.975,0.972
+evento_6429,Si,,1053.65,0.999,0.999
+evento_6637,Si,,700.84,0.999,0.999
+evento_6667,Si,,323.89,0.999,0.999
+evento_7096,Si,,808.91,0.999,0.954
+evento_7250,Si,,2380.69,0.999,0.999
+evento_7345,Si,,470.94,0.999,0.999
+evento_7531,Si,,1229.46,0.988,0.988
+evento_8019,Si,,123.39,0.994,0.994
+evento_8317,Si,,4273.33,0.999,0.999
+evento_8433,Si,,3841.83,0.999,0.999
+evento_8527,Si,,455.92,0.999,0.999
+evento_8559,Si,,1187.12,0.999,0.999
+evento_8562,Si,,1237.34,0.999,0.999
+evento_8594,Si,,1050.12,0.999,0.999
+evento_8658,Si,,406.23,0.999,0.999
+evento_8733,Si,,115.93,0.999,0.999
+evento_9028,No,Cobertura insuficiente,803.17,0.746,0.746
+evento_9366,No,Cobertura insuficiente,2736.83,0.984,0.878
+evento_9413,Si,,2617.94,0.999,0.939
+evento_9875,Si,,209.43,0.999,0.999
+evento_9963,Si,,71.01,0.999,0.999
+evento_10003,Si,,661.54,0.999,0.999
+evento_10331,Si,,2839.25,0.999,0.999
+evento_10728,Si,,1751.43,0.999,0.999
+evento_10829,Si,,798.71,0.999,0.999
+evento_10949,Si,,277.03,0.999,0.999
+evento_11130,Si,,655.62,0.921,0.921
+evento_11132,Si,,55.23,0.999,0.999
+evento_11152,Si,,62.30,0.999,0.999
+evento_11283,No,Cobertura insuficiente,47.12,0.557,0.557
+evento_11548,Si,,2117.41,0.957,0.938
+evento_11567,Si,,2121.91,0.998,0.988
+evento_11780,Si,,1020.95,0.999,0.926
+evento_11833,Si,,800.21,1.000,0.975
+evento_11862,Si,,1232.47,0.999,0.997
+evento_11928,Si,,100.23,0.999,0.999
+evento_11973,Si,,714.33,0.999,0.999
+evento_12040,Si,,1397.24,0.999,0.999
+evento_12038,Si,,1047.75,0.999,0.999
+evento_12268,Si,,104.11,0.971,0.971
+evento_12290,Si,,277.54,0.943,0.943
+evento_12313,Si,,143.45,0.999,0.999
+evento_12366,Si,,138.86,0.936,0.936
+evento_12423,No,Cobertura insuficiente,14.54,0.361,0.361
+evento_0044,Si,,1234.47,0.999,0.999
+evento_0063,Si,,3366.19,0.986,0.983
+evento_1427,Si,,4664.89,0.999,0.999
+evento_1459,Si,,3037.10,0.999,0.999
+evento_1481,Si,,1267.02,0.999,0.999
+evento_1548,Si,,3081.90,0.999,0.999
+evento_1560,Si,,1909.74,0.999,0.999
+evento_1651,Si,,2101.20,0.993,0.993
+evento_1703,Si,,181.41,0.946,0.945
+evento_1733,Si,,435.52,0.949,0.949
+evento_1826,Si,,900.42,0.992,0.992
+evento_2360,No,Cobertura insuficiente,810.27,0.821,0.821
+evento_2647,Si,,1741.93,0.999,0.999
+evento_2776,Si,,3822.49,0.996,0.996
+evento_2897,No,Cobertura insuficiente,375.30,0.121,0.121
+evento_2941,No,Cobertura insuficiente,100.27,0.624,0.624
+evento_3179,No,Cobertura insuficiente,344.10,0.523,0.172
+evento_3449,No,Cobertura insuficiente,1254.39,0.999,0.898
+evento_3827,Si,,2386.08,0.999,0.999
+evento_4009,Si,,1029.80,0.999,0.999
+evento_4028,Si,,986.97,0.999,0.999
+evento_4040,Si,,8087.90,0.999,0.999
+evento_4216,Si,,373.29,0.999,0.999
+evento_4222,Si,,3467.38,0.999,0.999
+evento_4230,Si,,2422.56,0.999,0.999
+evento_4324,Si,,1266.84,0.999,0.999
+evento_4521,No,Cobertura insuficiente,969.85,0.999,0.265
+evento_4882,Si,,6393.95,0.999,0.999
+evento_4921,Si,,3490.45,0.999,0.999
+evento_4945,Si,,2315.54,0.999,0.999
+evento_5146,Si,,1003.18,0.999,0.999
+evento_5409,No,Cobertura insuficiente,94.96,0.806,0.806
+evento_5422,No,Cobertura insuficiente,284.07,0.789,0.789
+evento_5886,Si,,704.85,0.999,0.953
+evento_5951,Si,,2736.11,0.999,0.999
+evento_5956,Si,,762.00,0.999,0.999
+evento_6117,Si,,792.30,0.999,0.999
+evento_6131,Si,,1472.94,0.999,0.999
+evento_6159,Si,,2244.28,0.999,0.999
+evento_6200,Si,,3858.12,0.999,0.999
+evento_6314,Si,,2354.63,0.999,0.999
+evento_6326,Si,,428.51,0.999,0.999
+evento_6378,Si,,4236.55,0.999,0.999
+evento_6409,Si,,2766.63,0.999,0.999
+evento_6423,Si,,774.03,0.999,0.999
+evento_6428,Si,,3318.00,0.999,0.999
+evento_6540,Si,,1284.83,1.000,1.000
+evento_6705,No,Cobertura insuficiente,204.06,0.270,0.270
+evento_7307,Si,,3469.49,0.999,0.999
+evento_7410,Si,,1226.08,0.999,0.999
+evento_7535,Si,,2113.48,0.999,0.999
+evento_7564,No,Cobertura insuficiente,574.14,0.899,0.899
+evento_8507,Si,,2111.10,0.999,0.999
+evento_8654,Si,,4844.13,0.999,0.999
+evento_8726,Si,,1814.48,1.000,1.000
+evento_8807,Si,,2717.07,0.999,0.999
+evento_8844,Si,,1395.76,0.999,0.999
+evento_8843,Si,,1990.68,0.999,0.999
+evento_8888,Si,,60.30,0.999,0.999
+evento_8907,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_9015,No,Cobertura insuficiente,372.48,0.833,0.720
+evento_9117,Si,,2015.01,0.994,0.948
+evento_9325,Si,,2728.49,0.999,0.989
+evento_9546,Si,,2878.08,0.999,0.999
+evento_9564,Si,,3953.93,0.999,0.999
+evento_9734,Si,,2961.99,0.999,0.999
+evento_9861,Si,,171.04,0.999,0.998
+evento_9893,Si,,3605.92,0.999,0.999
+evento_9982,Si,,2061.03,0.999,0.999
+evento_10008,Si,,8.63,0.999,0.999Si,
+evento_10011,Si,,94.47,0.999,0.999
+evento_10063,Si,,95.89,0.999,0.999
+evento_10064,Si,,90.59,0.999,0.999
+evento_10068,Si,,267.58,0.999,0.999
+evento_10089,Si,,151.02,0.994,0.994
+evento_10130,Si,,45.34,0.999,0.999
+evento_10140,Si,,88.50,1.000,1.000
+evento_10754,Si,,811.18,0.999,0.999
+evento_10850,Si,,1329.02,0.999,0.999
+evento_10853,Si,,315.45,0.999,0.999
+evento_10870,Si,,1158.75,0.999,0.999
+evento_10960,Si,,1002.02,0.999,0.999
+evento_11066,Si,,2945.50,0.999,0.999
+evento_11163,Si,,201.52,0.999,0.999
+evento_11231,Si,,319.90,0.999,0.999
+evento_11232,Si,,152.15,0.999,0.999
+evento_11280,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_11581,Si,,745.11,0.979,0.968
+evento_11807,Si,,2419.02,0.999,0.999
+evento_11826,No,Cobertura insuficiente,2599.92,0.999,0.878
+evento_11848,Si,,452.39,0.999,0.999
+evento_11902,Si,,2064.56,0.999,0.999
+evento_11968,Si,,123.60,0.999,0.999
+evento_12010,Si,,2396.07,0.999,0.999
+evento_12011,Si,,1376.89,0.999,0.999
+evento_12249,Si,,1362.86,0.999,0.999
+evento_12375,Si,,759.10,0.999,0.999
+evento_12743,Si,,2505.65,0.999,0.999
+evento_0105,No,Cobertura insuficiente,27.87,0.255,0.102
+evento_0163,No,Cobertura insuficiente,1576.71,0.965,0.560
+evento_0207,Si,,1124.15,0.996,0.975
+evento_0490,No,Cobertura insuficiente,1235.09,0.626,0.547
+evento_0548,No,Cobertura insuficiente,25.68,0.072,0.072
+evento_0640,No,Cobertura insuficiente,10.05,0.417,0.417
+evento_0661,No,Cobertura insuficiente,9.78,0.322,0.321
+evento_1201,No,Cobertura insuficiente,546.90,0.995,0.612
+evento_1219,No,Cobertura insuficiente,1967.00,0.996,0.897
+evento_1549,Si,,1998.40,0.999,0.997
+evento_1663,No,Cobertura insuficiente,3663.87,0.999,0.812
+evento_2276,No,Cobertura insuficiente,330.27,0.994,0.827
+evento_2478,No,Cobertura insuficiente,3141.34,0.951,0.900
+evento_2668,Si,,1858.81,0.999,0.992
+evento_2866,Si,,72.89,0.999,0.954
+evento_3353,Si,,760.18,0.999,0.999
+evento_3416,Si,,1187.49,0.999,0.998
+evento_3778,Si,,639.20,0.999,0.999
+evento_3802,Si,,763.38,0.999,0.999
+evento_3905,Si,,194.40,0.999,0.999
+evento_4209,Si,,1787.11,0.999,0.999
+evento_4763,Si,,643.58,0.999,0.999
+evento_5170,Si,,65.84,0.999,0.999
+evento_5187,Si,,4364.61,0.999,0.999
+evento_5251,Si,,285.75,0.999,0.999
+evento_5269,Si,,264.90,0.999,0.999
+evento_5308,Si,,606.83,0.996,0.996
+evento_5333,Si,,244.98,0.999,0.999
+evento_5628,No,Cobertura insuficiente,1397.85,0.998,0.782
+evento_5812,Si,,2183.00,0.999,0.994
+evento_5916,Si,,1803.31,0.999,0.999
+evento_6037,Si,,1100.14,0.999,0.999
+evento_6041,Si,,1697.50,0.999,0.999
+evento_6080,Si,,521.94,0.999,0.999
+evento_6269,Si,,1200.27,0.999,0.997
+evento_6327,Si,,1825.28,0.964,0.960
+evento_6406,Si,,2612.85,0.999,0.999
+evento_6562,Si,,1288.96,0.999,0.999
+evento_6580,Si,,10265.18,0.999,0.999
+evento_6662,Si,,1283.11,0.999,0.999
+evento_6924,Si,,109.87,0.998,0.998
+evento_7615,Si,,57.54,0.999,0.999
+evento_8028,Si,,371.07,0.999,0.999
+evento_8434,Si,,289.78,0.999,0.999
+evento_8462,Si,,547.37,0.999,0.999
+evento_8738,Si,,907.16,0.999,0.999
+evento_8812,Si,,452.08,0.999,0.998
+evento_9400,Si,,651.90,0.999,0.996
+evento_9687,Si,,556.85,0.999,0.999
+evento_9859,Si,,566.11,0.999,0.999
+evento_10056,Si,,750.41,1.000,1.000
+evento_11064,Si,,106.41,0.999,0.999
+evento_11238,Si,,164.56,0.999,0.999
+evento_11254,Si,,71.01,0.999,0.999
+evento_11632,Si,,952.49,0.999,0.999
+evento_11863,Si,,722.84,0.999,0.999
+evento_11948,Si,,832.77,0.999,0.999
+evento_11984,Si,,233.79,0.999,0.999
+evento_12166,Si,,3311.32,0.999,0.999
+evento_12163,Si,,1978.59,0.999,0.999
+evento_12172,Si,,368.99,0.999,0.999
+evento_12664,No,Cobertura insuficiente,757.27,0.999,0.876
+evento_0439,Si,,7510.59,0.999,0.999
+evento_0624,No,Cobertura insuficiente,3272.96,0.999,0.809
+evento_1550,No,Cobertura insuficiente,3152.86,0.445,0.445
+evento_1585,Si,,6212.19,0.997,0.997
+evento_1629,No,Cobertura insuficiente,5408.14,0.865,0.865
+evento_2849,Si,,1336.32,0.999,0.999
+evento_3901,Si,,2727.93,1.000,1.000
+evento_3946,Si,,1641.66,0.999,0.999
+evento_4344,No,Cobertura insuficiente,23.42,0.208,0.208
+evento_4708,Si,,3427.87,0.999,0.999
+evento_5026,Si,,2731.78,0.999,0.999
+evento_5076,Si,,3022.20,0.999,0.999
+evento_6424,Si,,2852.35,0.999,0.999
+evento_6528,Si,,664.93,0.999,0.999
+evento_6717,Si,,16.12,0.999,0.999
+evento_7115,Si,,2361.26,0.999,0.995
+evento_7215,Si,,4081.09,0.999,0.999
+evento_7261,Si,,4143.16,0.999,0.999
+evento_7462,Si,,2818.79,0.999,0.999
+evento_7994,Si,,2614.60,0.999,0.980
+evento_8143,Si,,5832.06,0.999,0.996
+evento_8625,Si,,5032.79,0.999,0.999
+evento_9519,Si,,4370.01,1.000,1.000
+evento_9521,Si,,1542.29,0.999,0.995
+evento_11042,Si,,1843.08,0.999,0.999
+evento_11041,Si,,1689.42,0.999,0.999
+evento_11213,Si,,101.54,0.999,0.999
+evento_0279,No,Cobertura insuficiente,392.01,0.956,0.563
+evento_0369,No,Cobertura insuficiente,108.30,0.992,0.322
+evento_0535,No,Cobertura insuficiente,25.58,0.989,0.026
+evento_0558,No,Cobertura insuficiente,7.85,0.977,0.105
+evento_0564,No,Cobertura insuficiente,322.41,0.991,0.726
+evento_0570,No,Sin imagenes,0,,
+evento_0647,No,Cobertura insuficiente,98.15,0.941,0.314
+evento_1163,Si,,2847.52,0.999,0.999
+evento_1236,Si,,4236.21,1.000,0.956
+evento_1281,No,Cobertura insuficiente,3.53,0.244,0.244
+evento_1426,No,Cobertura insuficiente,981.07,0.978,0.803
+evento_1453,Si,,1464.37,0.985,0.984
+evento_1466,Si,,1478.55,0.966,0.966
+evento_1509,No,Cobertura insuficiente,1417.68,0.578,0.578
+evento_1547,Si,,1637.47,0.990,0.990
+evento_1577,No,Cobertura insuficiente,44.29,0.053,0.053
+evento_1680,No,Cobertura insuficiente,4262.33,0.707,0.707
+evento_1689,No,Sin imagenes,0,,
+evento_1711,No,Cobertura insuficiente,755.68,0.816,0.814
+evento_1787,No,Cobertura insuficiente,96.57,0.681,0.518
+evento_1794,No,Cobertura insuficiente,13.78,0.082,0.072
+evento_1804,No,Cobertura insuficiente,19.00,0.082,0.080
+evento_1821,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1873,No,Cobertura insuficiente,0.00,0.897,0.000
+evento_2380,Si,,2274.46,0.999,0.954
+evento_2485,Si,,785.72,0.999,0.945
+evento_2722,Si,,648.10,0.999,0.999
+evento_2781,Si,,1035.20,0.992,0.992
+evento_2916,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_3595,Si,,989.01,0.999,0.998
+evento_3648,Si,,586.13,0.999,0.999
+evento_3653,Si,,756.82,0.999,0.999
+evento_3793,Si,,965.66,0.999,0.999
+evento_3795,Si,,1574.98,0.999,0.999
+evento_3874,Si,,653.38,0.999,0.999
+evento_3927,Si,,308.02,0.999,0.994
+evento_3962,Si,,1762.71,0.999,0.999
+evento_4042,Si,,400.16,0.999,0.999
+evento_4068,Si,,456.38,1.000,1.000
+evento_4093,Si,,1122.80,0.999,0.999
+evento_4186,Si,,1298.07,0.999,0.999
+evento_4332,No,Cobertura insuficiente,0.00,0.026,0.026
+evento_4530,No,Cobertura insuficiente,208.06,0.999,0.595
+evento_4576,No,Cobertura insuficiente,1069.67,0.999,0.866
+evento_4883,Si,,3380.34,0.999,0.999
+evento_5000,Si,,1206.54,0.999,0.999
+evento_5124,Si,,987.86,0.999,0.999
+evento_5122,Si,,461.74,0.999,0.999
+evento_5244,No,Cobertura insuficiente,124.09,0.863,0.863
+evento_5258,No,Cobertura insuficiente,93.32,0.874,0.874
+evento_5265,Si,,100.72,0.999,0.999
+evento_5294,Si,,229.29,0.973,0.973
+evento_5986,Si,,963.70,0.999,0.999
+evento_6015,Si,,2027.24,0.999,0.999
+evento_6130,Si,,3652.86,0.999,0.999
+evento_6273,Si,,1029.16,0.999,0.999
+evento_6419,Si,,886.33,0.999,0.999
+evento_6603,Si,,669.34,0.999,0.998
+evento_6969,Si,,1381.64,0.999,0.996
+evento_7195,Si,,910.34,0.999,0.997
+evento_7355,Si,,781.29,0.999,0.999
+evento_7541,Si,,606.02,0.982,0.982
+evento_8211,Si,,5684.17,0.999,0.971
+evento_8268,Si,,4307.60,0.999,0.988
+evento_8538,Si,,1296.25,0.999,0.999
+evento_8734,Si,,122.85,0.999,0.998
+evento_8737,Si,,28.68,0.999,0.999
+evento_9377,Si,,1724.27,0.997,0.961
+evento_9533,Si,,1280.60,0.999,0.999
+evento_9693,Si,,1719.56,0.999,0.999
+evento_9781,Si,,731.56,0.999,0.999
+evento_9890,Si,,182.25,0.999,0.999
+evento_9944,Si,,357.47,0.999,0.999
+evento_9965,Si,,137.62,0.999,0.999
+evento_10166,No,Cobertura insuficiente,50.03,0.872,0.851
+evento_10472,Si,,1412.22,0.999,0.999
+evento_10513,Si,,2121.62,0.999,0.950
+evento_10634,Si,,1376.26,0.999,0.999
+evento_10732,Si,,148.67,0.999,0.999
+evento_11292,No,Cobertura insuficiente,3.78,0.804,0.804
+evento_11664,Si,,1193.79,0.999,0.993
+evento_11970,Si,,487.53,0.999,0.999
+evento_12032,Si,,709.36,0.999,0.999
+evento_12058,Si,,359.54,0.999,0.999
+evento_12148,Si,,382.63,0.999,0.999
+evento_12149,Si,,192.92,0.999,0.999
+evento_12307,Si,,1194.13,0.999,0.999
+evento_0073,Si,,1113.98,0.910,0.910
+evento_0381,No,Cobertura insuficiente,500.91,0.394,0.393
+evento_0454,No,Cobertura insuficiente,2219.68,0.798,0.797
+evento_1042,No,Sin imagenes,0,,
+evento_1158,Si,,1585.53,0.999,0.956
+evento_1480,Si,,1194.85,0.999,0.999
+evento_1531,Si,,526.76,0.993,0.992
+evento_1566,Si,,3296.02,0.999,0.999
+evento_1735,Si,,657.53,0.994,0.992
+evento_1798,Si,,2714.64,0.997,0.997
+evento_1819,Si,,1319.22,0.992,0.992
+evento_1828,No,Cobertura insuficiente,4518.65,0.740,0.740
+evento_1875,Si,,2444.33,0.997,0.997
+evento_1886,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1890,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_2419,No,Cobertura insuficiente,1211.62,0.999,0.812
+evento_2563,No,Cobertura insuficiente,312.19,0.999,0.370
+evento_2656,Si,,832.97,0.999,0.999
+evento_2691,Si,,5166.64,0.999,0.999
+evento_2917,Si,,145.23,0.996,0.996
+evento_2950,No,Cobertura insuficiente,121.14,0.837,0.828
+evento_2964,No,Cobertura insuficiente,19.92,0.881,0.814
+evento_3379,No,Cobertura insuficiente,2322.85,0.999,0.848
+evento_3515,Si,,3488.15,0.999,0.999
+evento_3506,Si,,4896.89,0.999,0.999
+evento_3556,Si,,1313.94,0.999,0.998
+evento_3587,Si,,377.81,1.000,1.000
+evento_3763,Si,,1575.99,0.999,0.999
+evento_4046,Si,,1750.21,0.999,0.999
+evento_4135,Si,,2861.68,0.999,0.999
+evento_4329,Si,,1699.67,0.999,0.999
+evento_4647,Si,,2127.40,0.999,0.999
+evento_4781,Si,,2404.52,0.999,0.999
+evento_4806,Si,,1682.73,0.999,0.999
+evento_5102,Si,,2930.21,0.999,0.999
+evento_5884,Si,,1987.37,0.999,0.999
+evento_5933,Si,,1635.76,0.999,0.999
+evento_6257,Si,,2172.34,0.999,0.999
+evento_6685,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_6719,Si,,29.10,0.922,0.922
+evento_6754,No,Cobertura insuficiente,2.22,0.344,0.212
+evento_7346,Si,,1878.84,0.999,0.999
+evento_7614,Si,,153.29,0.999,0.999
+evento_7978,No,Cobertura insuficiente,851.15,0.999,0.702
+evento_8227,Si,,3165.53,0.999,0.999
+evento_8281,Si,,3500.41,0.999,0.999
+evento_8431,Si,,2470.53,0.999,0.999
+evento_8500,Si,,8024.08,0.999,0.999
+evento_8541,Si,,1170.22,0.999,0.999
+evento_8558,Si,,5224.58,0.999,0.999
+evento_8718,Si,,4234.98,0.999,0.999
+evento_8744,Si,,560.79,0.999,0.999
+evento_8829,Si,,2275.07,0.995,0.995
+evento_9363,Si,,2953.52,0.999,0.998
+evento_9438,Si,,1453.79,0.999,0.999
+evento_9954,Si,,3305.34,0.999,0.999
+evento_10009,Si,,1731.04,0.999,0.998
+evento_10155,No,Cobertura insuficiente,26.33,0.898,0.898
+evento_10242,Si,,69.13,0.998,0.998
+evento_10559,Si,,339.53,0.999,0.999
+evento_10597,Si,,1730.51,0.999,0.998
+evento_10610,Si,,1178.51,0.999,0.999
+evento_10935,Si,,657.68,0.999,0.999
+evento_10956,Si,,208.15,0.999,0.999
+evento_10958,Si,,104.03,0.999,0.999
+evento_11208,Si,,631.55,0.999,0.999
+evento_11214,Si,,1531.54,1.000,1.000
+evento_11522,No,Cobertura insuficiente,1426.45,0.834,0.816
+evento_12057,Si,,1303.53,0.999,0.999
+evento_12075,Si,,1683.19,0.999,0.999
+evento_12555,Si,,4030.81,0.999,0.981
+evento_12654,Si,,2590.78,0.999,0.994
+evento_12839,Si,,2217.72,0.999,0.999
+evento_0066,No,Cobertura insuficiente,114.71,0.536,0.329
+evento_0108,No,Cobertura insuficiente,570.46,0.241,0.076
+evento_0206,No,Cobertura insuficiente,525.45,0.933,0.296
+evento_0427,No,Cobertura insuficiente,2248.61,0.999,0.863
+evento_0545,No,Sin imagenes,0,,
+evento_0609,No,Cobertura insuficiente,20.28,0.186,0.182
+evento_0622,No,Cobertura insuficiente,14.01,0.542,0.542
+evento_0639,No,Cobertura insuficiente,0.18,0.015,0.015
+evento_1059,Si,,718.54,0.999,0.980
+evento_1474,No,Cobertura insuficiente,915.47,0.999,0.467
+evento_1706,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1707,No,Cobertura insuficiente,559.44,0.196,0.144
+evento_1708,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1816,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1876,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_2244,No,Cobertura insuficiente,1385.22,0.998,0.873
+evento_2488,Si,,1027.74,0.977,0.929
+evento_2767,Si,,1208.61,0.999,0.990
+evento_2965,No,Cobertura insuficiente,9.34,0.344,0.344
+evento_3655,Si,,566.03,0.999,0.999
+evento_3828,Si,,621.73,0.999,0.999
+evento_4090,Si,,1083.48,0.999,0.999
+evento_4184,Si,,812.25,0.999,0.999
+evento_4254,Si,,657.53,0.999,0.999
+evento_4323,Si,,1290.58,0.962,0.962
+evento_4780,Si,,1765.07,0.999,0.999
+evento_4874,Si,,2337.92,0.999,0.999
+evento_5145,Si,,395.71,0.999,0.999
+evento_5375,No,Cobertura insuficiente,20.36,0.822,0.822
+evento_5436,No,Cobertura insuficiente,2.31,0.601,0.578
+evento_5719,Si,,576.50,0.999,0.998
+evento_6164,Si,,2017.06,0.999,0.999
+evento_6187,Si,,501.44,0.999,0.999
+evento_6252,Si,,3215.65,0.999,0.999
+evento_6338,Si,,533.93,0.999,0.999
+evento_6341,Si,,530.45,0.998,0.998
+evento_6477,Si,,224.07,0.999,0.999
+evento_6686,Si,,1096.81,0.999,0.999
+evento_7038,Si,,367.06,0.999,0.999
+evento_7084,Si,,1161.65,0.999,0.995
+evento_7430,Si,,484.37,0.999,0.999
+evento_7513,Si,,940.26,0.999,0.999
+evento_7514,Si,,248.99,0.999,0.999
+evento_8058,Si,,425.45,0.999,0.999
+evento_8182,Si,,1530.93,0.999,0.999
+evento_8323,Si,,1572.62,0.999,0.999
+evento_8402,Si,,620.13,1.000,1.000
+evento_8435,Si,,415.49,0.999,0.999
+evento_8513,Si,,640.20,0.999,0.999
+evento_8616,Si,,323.73,0.999,0.999
+evento_8787,Si,,4534.43,0.999,0.999
+evento_8893,Si,,32.13,0.999,0.999
+evento_9383,Si,,570.40,0.999,0.999
+evento_9440,Si,,2337.32,0.999,0.999
+evento_9670,Si,,2442.34,0.999,0.999
+evento_9761,Si,,262.37,0.999,0.999
+evento_9820,Si,,2026.58,0.999,0.998
+evento_9990,Si,,84.66,0.999,0.999
+evento_9998,Si,,1705.28,0.999,0.999
+evento_10106,Si,,46.51,0.999,0.999
+evento_10609,Si,,872.60,0.999,0.999
+evento_10780,Si,,463.10,0.999,0.999
+evento_11007,Si,,115.89,0.999,0.999
+evento_11121,Si,,224.42,0.999,0.998
+evento_11541,Si,,423.84,0.999,0.999
+evento_12180,Si,,142.25,0.999,0.999
+evento_12323,Si,,1495.45,0.999,0.999
+evento_12393,Si,,1150.16,0.999,0.999
+evento_12667,Si,,1228.82,0.999,0.952
+evento_0383,Si,,2579.69,0.999,0.999
+evento_0518,Si,,3730.58,0.999,0.964
+evento_0659,No,Cobertura insuficiente,0.00,0.010,0.010
+evento_0981,Si,,2015.98,0.998,0.909
+evento_1376,No,Cobertura insuficiente,2172.44,0.607,0.607
+evento_1486,No,Cobertura insuficiente,2026.18,0.722,0.722
+evento_1578,Si,,2188.51,0.993,0.993
+evento_1686,Si,,725.48,0.923,0.923
+evento_1840,No,Cobertura insuficiente,0.00,0.006,0.006
+evento_3549,Si,,1565.26,1.000,0.996
+evento_3660,Si,,3735.87,0.999,0.999
+evento_4299,Si,,538.98,0.998,0.998
+evento_4310,Si,,690.48,0.997,0.997
+evento_4936,Si,,4051.14,0.999,0.999
+evento_5940,Si,,5832.17,0.999,0.999
+evento_6051,Si,,5674.47,0.999,0.999
+evento_6239,Si,,5229.05,0.999,0.999
+evento_6231,Si,,5595.73,1.000,1.000
+evento_6455,Si,,4321.76,0.999,0.999
+evento_6638,Si,,621.93,0.999,0.999
+evento_6681,Si,,19.41,0.969,0.969
+evento_7089,Si,,2522.12,1.000,0.953
+evento_7924,No,Cobertura insuficiente,1716.03,0.995,0.586
+evento_8641,Si,,3801.62,0.999,0.999
+evento_9664,Si,,4548.16,0.999,0.999
+evento_9674,Si,,6562.99,0.999,0.999
+evento_9837,Si,,3206.29,0.999,0.999
+evento_10012,Si,,896.25,0.999,0.999
+evento_10125,Si,,342.50,0.998,0.998
+evento_10491,Si,,631.79,0.999,0.998
+evento_11144,Si,,196.50,0.999,0.999
+evento_11235,Si,,2907.83,0.999,0.999
+evento_11774,Si,,1839.54,0.999,0.999
+evento_11776,Si,,2675.88,0.999,0.998
+evento_12371,Si,,778.06,1.000,1.000
+evento_12712,Si,,4179.76,1.000,1.000
+evento_0202,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0382,No,Cobertura insuficiente,183.76,0.923,0.475
+evento_0405,No,Cobertura insuficiente,0.00,0.058,0.000
+evento_0533,No,Cobertura insuficiente,45.31,0.751,0.127
+evento_0543,No,Sin imagenes,0,,
+evento_0621,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1446,Si,,687.23,0.960,0.960
+evento_1478,Si,,477.47,0.999,0.994
+evento_1572,No,Cobertura insuficiente,363.47,0.361,0.361
+evento_1608,No,Cobertura insuficiente,623.59,0.714,0.246
+evento_1678,No,Cobertura insuficiente,77.46,0.164,0.164
+evento_1685,Si,,248.11,0.969,0.969
+evento_1770,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_2346,No,Cobertura insuficiente,512.25,0.970,0.744
+evento_2327,No,Cobertura insuficiente,1621.91,0.989,0.859
+evento_2558,Si,,601.30,0.999,0.998
+evento_2845,No,Cobertura insuficiente,174.15,0.526,0.526
+evento_2854,Si,,40.70,0.961,0.961
+evento_2847,Si,,1123.20,0.999,0.999
+evento_2853,No,Cobertura insuficiente,82.81,0.687,0.687
+evento_2927,No,Cobertura insuficiente,104.26,0.251,0.251
+evento_2936,No,Cobertura insuficiente,343.06,0.847,0.847
+evento_3492,No,Cobertura insuficiente,1076.39,1.000,0.707
+evento_3529,Si,,1478.80,1.000,0.926
+evento_3702,Si,,1471.26,0.999,0.999
+evento_3859,Si,,1322.88,0.999,0.999
+evento_3870,Si,,2125.98,0.999,0.999
+evento_4031,Si,,1454.72,0.999,0.999
+evento_4082,Si,,965.09,0.999,0.999
+evento_4132,Si,,425.14,0.999,0.999
+evento_4119,Si,,626.58,0.999,0.999
+evento_4337,No,Cobertura insuficiente,65.18,0.158,0.158
+evento_4804,Si,,2106.18,0.999,0.999
+evento_4904,Si,,3233.71,0.999,0.999
+evento_4938,Si,,2462.10,0.999,0.999
+evento_4968,Si,,4604.19,0.999,0.999
+evento_5063,Si,,2646.21,0.999,0.999
+evento_5232,Si,,104.10,0.978,0.978
+evento_5324,Si,,220.74,0.914,0.914
+evento_5410,No,Cobertura insuficiente,2.32,0.073,0.073
+evento_5746,No,Cobertura insuficiente,1354.69,0.999,0.898
+evento_5911,Si,,3272.20,0.999,0.915
+evento_5960,Si,,3941.43,0.999,0.999
+evento_16852,Si,,2960.25,0.999,0.999
+evento_6026,Si,,6013.46,0.999,0.999
+evento_5998,Si,,1129.37,0.999,0.999
+evento_6007,Si,,1446.83,0.999,0.999
+evento_6152,Si,,1774.10,0.999,0.999
+evento_6201,Si,,933.22,1.000,1.000
+evento_6294,Si,,934.86,1.000,1.000
+evento_6345,Si,,1516.85,0.999,0.999
+evento_6362,Si,,2504.00,0.999,0.999
+evento_6615,Si,,1067.65,0.999,0.999
+evento_6692,Si,,23.06,0.984,0.983
+evento_6690,No,Cobertura insuficiente,1.87,0.070,0.070
+evento_6720,No,Cobertura insuficiente,6.59,0.345,0.345
+evento_7032,No,Cobertura insuficiente,1410.18,0.999,0.708
+evento_7438,Si,,641.51,0.987,0.987
+evento_7537,Si,,198.28,0.966,0.965
+evento_7519,No,Cobertura insuficiente,214.94,0.845,0.845
+evento_7622,Si,,330.68,0.999,0.999
+evento_8123,Si,,1065.73,0.999,0.997
+evento_8202,Si,,4657.90,0.999,0.999
+evento_8312,Si,,4553.05,0.999,0.908
+evento_8288,Si,,2316.13,0.999,0.998
+evento_8353,Si,,3742.62,0.999,0.999
+evento_8372,Si,,1214.21,0.999,0.999
+evento_8572,Si,,634.49,0.999,0.999
+evento_8548,Si,,330.38,1.000,1.000
+evento_8593,Si,,573.64,0.999,0.999
+evento_8590,Si,,1120.09,0.999,0.999
+evento_8588,Si,,293.30,0.999,0.999
+evento_8772,No,Cobertura insuficiente,121.74,0.887,0.887
+evento_9401,Si,,555.56,0.999,0.999
+evento_9468,No,Cobertura insuficiente,920.16,0.999,0.647
+evento_9530,Si,,324.22,0.999,0.999
+evento_9754,Si,,756.06,0.998,0.998
+evento_9874,Si,,246.51,0.999,0.999
+evento_9916,Si,,129.77,0.999,0.999
+evento_10100,Si,,484.03,0.999,0.999
+evento_10447,No,Cobertura insuficiente,951.81,0.692,0.686
+evento_10842,Si,,136.83,0.999,0.999
+evento_10867,Si,,401.40,0.999,0.999
+evento_10917,Si,,283.43,0.999,0.999
+evento_10954,Si,,55.44,0.999,0.999
+evento_11038,Si,,655.07,0.987,0.987
+evento_11128,Si,,45.89,0.999,0.999
+evento_11690,Si,,1494.65,0.999,0.992
+evento_11883,Si,,781.16,0.999,0.999
+evento_11866,Si,,862.32,0.999,0.994
+evento_11909,Si,,715.90,0.999,0.950
+evento_11920,Si,,401.98,0.999,0.999
+evento_11981,Si,,696.99,0.999,0.999
+evento_12025,Si,,1796.19,0.999,0.999
+evento_12123,Si,,1312.76,0.999,0.999
+evento_12184,Si,,160.52,0.915,0.915
+evento_12161,Si,,174.71,0.970,0.970
+evento_12277,Si,,1769.07,0.999,0.999
+evento_12312,Si,,243.04,0.999,0.999
+evento_12551,Si,,1397.78,0.999,0.986
+evento_0135,Si,,2324.12,0.966,0.966
+evento_0350,No,Cobertura insuficiente,52.67,0.241,0.233
+evento_0534,No,Sin imagenes,0,,
+evento_0551,No,Cobertura insuficiente,41.96,0.382,0.382
+evento_0547,No,Cobertura insuficiente,29.81,0.033,0.033
+evento_0569,No,Cobertura insuficiente,229.33,0.999,0.453
+evento_0598,No,Sin imagenes,0,,
+evento_0663,No,Sin imagenes,0,,
+evento_1330,Si,,1579.82,0.999,0.998
+evento_1334,Si,,6239.88,0.999,0.991
+evento_1471,Si,,2664.59,0.999,0.999
+evento_1514,Si,,2538.29,0.999,0.999
+evento_1625,Si,,2427.37,0.999,0.999
+evento_1682,No,Cobertura insuficiente,475.30,0.774,0.774
+evento_1715,Si,,2330.65,0.999,0.999
+evento_1728,Si,,953.26,0.999,0.999
+evento_1866,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1881,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_2306,No,Cobertura insuficiente,1375.30,0.999,0.815
+evento_2789,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_2966,No,Cobertura insuficiente,0.98,0.149,0.023
+evento_2988,No,Cobertura insuficiente,1882.71,0.817,0.443
+evento_3032,No,Cobertura insuficiente,264.92,0.385,0.204
+evento_3418,Si,,1879.98,0.999,0.993
+evento_3592,Si,,3621.70,0.999,0.999
+evento_3593,Si,,1212.79,0.999,0.999
+evento_3637,Si,,2027.71,0.999,0.999
+evento_3816,Si,,1814.78,0.999,0.999
+evento_4001,Si,,3601.24,0.999,0.999
+evento_3987,Si,,494.67,0.999,0.999
+evento_4007,Si,,3243.07,0.999,0.999
+evento_4026,Si,,748.27,0.999,0.999
+evento_4034,Si,,673.34,0.999,0.999
+evento_4594,Si,,2786.14,0.999,0.998
+evento_4925,Si,,5184.86,0.999,0.999
+evento_5054,Si,,2782.84,0.999,0.999
+evento_5059,Si,,4978.41,0.999,0.999
+evento_5094,Si,,2416.11,0.999,0.999
+evento_5277,Si,,399.79,0.981,0.981
+evento_5399,Si,,106.16,0.999,0.999
+evento_6076,Si,,448.80,0.999,0.999
+evento_6219,Si,,6271.06,0.999,0.999
+evento_6296,Si,,5485.51,0.999,0.999
+evento_6332,Si,,2685.82,0.999,0.999
+evento_6356,Si,,5329.60,0.999,0.999
+evento_6427,Si,,5301.35,0.999,0.999
+evento_6487,Si,,3240.57,0.999,0.999
+evento_6581,Si,,7696.30,0.999,0.999
+evento_6666,Si,,2729.53,0.999,0.999
+evento_7078,Si,,1582.91,0.999,0.948
+evento_7080,Si,,2049.07,0.999,0.999
+evento_7402,Si,,1908.34,0.999,0.999
+evento_7457,Si,,3784.53,1.000,1.000
+evento_7619,Si,,146.24,0.999,0.999
+evento_7996,Si,,2028.64,0.999,0.973
+evento_8270,Si,,2759.04,0.999,0.999
+evento_8373,Si,,2469.31,0.999,0.999
+evento_8561,Si,,1632.51,0.999,0.999
+evento_8636,Si,,8470.71,0.999,0.999
+evento_8741,Si,,3976.54,1.000,1.000
+evento_8727,Si,,363.82,0.999,0.999
+evento_8785,Si,,702.75,0.999,0.999
+evento_8848,Si,,1224.52,0.999,0.999
+evento_9159,No,Cobertura insuficiente,724.80,0.999,0.897
+evento_9611,Si,,3115.50,0.999,0.999
+evento_9709,Si,,5447.75,0.999,0.999
+evento_9826,Si,,1563.23,0.999,0.999
+evento_9894,Si,,4326.93,0.999,0.999
+evento_9935,Si,,5012.24,0.999,0.999
+evento_9992,Si,,416.34,0.999,0.999
+evento_10074,Si,,1433.09,0.999,0.999
+evento_10788,Si,,1383.21,0.999,0.999
+evento_10936,Si,,1176.20,0.999,0.999
+evento_10920,Si,,548.05,0.999,0.999
+evento_11186,Si,,2025.55,0.999,0.999
+evento_11233,Si,,2249.08,0.999,0.999
+evento_11557,No,Cobertura insuficiente,605.63,0.972,0.747
+evento_11576,Si,,2363.42,0.983,0.982
+evento_11715,Si,,2339.42,0.999,0.997
+evento_11809,Si,,3448.45,0.999,0.993
+evento_11972,Si,,984.24,0.999,0.999
+evento_12153,Si,,2782.23,0.999,0.999
+evento_12151,Si,,3704.71,0.999,0.999
+evento_12370,Si,,362.26,0.999,0.999
+evento_12780,Si,,3791.69,0.999,0.999
+evento_12815,Si,,2681.70,0.999,0.999
+evento_0085,No,Cobertura insuficiente,673.59,0.410,0.358
+evento_0512,No,Cobertura insuficiente,4475.04,0.999,0.667
+evento_0522,No,Cobertura insuficiente,11.60,0.301,0.149
+evento_1159,No,Cobertura insuficiente,411.30,0.639,0.638
+evento_1198,No,Cobertura insuficiente,337.50,0.999,0.709
+evento_1567,Si,,4923.77,0.931,0.931
+evento_1815,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1867,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_2842,Si,,1452.13,0.999,0.999
+evento_2885,Si,,23.30,0.999,0.999
+evento_3588,Si,,152.02,0.999,0.999
+evento_4255,Si,,2525.84,0.999,0.999
+evento_4277,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_4302,Si,,3626.25,0.988,0.988
+evento_4367,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_4677,Si,,535.67,0.999,0.999
+evento_4985,Si,,1665.65,0.999,0.999
+evento_5116,Si,,1636.31,0.999,0.999
+evento_6224,Si,,1040.82,0.999,0.999
+evento_6339,Si,,6466.83,0.999,0.999
+evento_6396,Si,,1563.81,0.999,0.997
+evento_6400,Si,,1120.40,0.999,0.999
+evento_6544,Si,,207.81,0.999,0.999
+evento_6530,Si,,3827.52,0.999,0.999
+evento_7232,Si,,201.64,0.999,0.999
+evento_7342,Si,,1809.12,0.999,0.999
+evento_7458,Si,,427.74,0.999,0.999
+evento_7964,No,Cobertura insuficiente,483.37,0.999,0.613
+evento_8187,Si,,1990.41,1.000,1.000
+evento_8232,Si,,1638.96,0.999,0.996
+evento_8363,Si,,827.26,0.999,0.999
+evento_8519,Si,,2116.04,0.999,0.999
+evento_8518,Si,,998.09,0.999,0.999
+evento_8619,Si,,1109.59,0.999,0.999
+evento_8667,Si,,573.80,1.000,1.000
+evento_8674,Si,,259.37,0.999,0.999
+evento_8715,Si,,2315.80,0.999,0.999
+evento_8817,Si,,1636.06,0.999,0.999
+evento_8870,Si,,60.17,0.999,0.999
+evento_9648,Si,,930.69,0.999,0.999
+evento_9680,Si,,1091.99,1.000,1.000
+evento_9987,Si,,1896.28,0.999,0.999
+evento_10054,Si,,331.94,1.000,1.000
+evento_10492,Si,,717.84,0.999,0.999
+evento_10716,Si,,516.95,0.999,0.998
+evento_10751,Si,,366.48,0.999,0.999
+evento_10799,Si,,579.06,0.999,0.999
+evento_10873,Si,,218.87,0.999,0.999
+evento_11251,Si,,1201.57,0.999,0.999
+evento_11905,Si,,1242.10,0.999,0.999
+evento_11974,Si,,2120.75,0.999,0.999
+evento_12035,Si,,3090.07,0.999,0.999
+evento_12320,Si,,3497.81,0.999,0.999
+evento_1328,No,Cobertura insuficiente,941.01,0.433,0.433
+evento_1353,No,Cobertura insuficiente,1692.00,0.643,0.643
+evento_1661,Si,,6266.50,0.981,0.981
+evento_3752,Si,,3276.83,0.999,0.999
+evento_3895,Si,,4147.89,0.999,0.999
+evento_4010,Si,,5183.77,0.999,0.999
+evento_4062,Si,,5547.87,0.999,0.999
+evento_4202,Si,,4090.50,0.997,0.997
+evento_4215,Si,,4632.10,0.999,0.999
+evento_4322,No,Cobertura insuficiente,63.39,0.707,0.706
+evento_5087,Si,,958.34,0.999,0.999
+evento_5176,Si,,4379.81,0.999,0.999
+evento_5364,Si,,1134.36,0.999,0.999
+evento_5397,Si,,159.83,0.999,0.999
+evento_6360,Si,,4730.11,0.999,0.999
+evento_6660,Si,,257.39,0.999,0.999
+evento_6962,Si,,1577.79,0.932,0.931
+evento_7434,Si,,4654.42,0.999,0.999
+evento_8039,No,Cobertura insuficiente,2172.45,0.999,0.666
+evento_8521,Si,,2918.50,0.999,0.999
+evento_8852,Si,,493.25,0.999,0.999
+evento_9246,No,Cobertura insuficiente,1533.75,0.999,0.821
+evento_9779,Si,,3672.30,0.999,0.999
+evento_9854,Si,,489.36,0.999,0.999
+evento_9856,Si,,2881.55,0.999,0.999
+evento_10684,Si,,2743.46,0.999,0.999
+evento_12199,Si,,3579.25,0.999,0.999
+evento_0003,Si,,2001.33,0.999,0.999
+evento_0186,Si,,493.19,0.999,0.999
+evento_0361,No,Cobertura insuficiente,63.21,0.316,0.291
+evento_0475,No,Cobertura insuficiente,132.15,0.694,0.684
+evento_0465,No,Cobertura insuficiente,3504.61,0.992,0.689
+evento_0528,No,Cobertura insuficiente,0.00,0.993,0.000
+evento_0565,No,Cobertura insuficiente,740.83,0.921,0.486
+evento_0645,No,Cobertura insuficiente,104.36,0.450,0.380
+evento_1287,No,Cobertura insuficiente,2483.59,0.999,0.649
+evento_1301,Si,,3745.49,0.999,0.979
+evento_1322,Si,,1731.06,0.999,0.911
+evento_1337,No,Cobertura insuficiente,93.10,0.999,0.114
+evento_1431,No,Cobertura insuficiente,758.40,0.646,0.646
+evento_1420,Si,,1637.57,0.937,0.937
+evento_1516,Si,,407.22,0.986,0.986
+evento_1529,Si,,1498.92,0.932,0.932
+evento_1546,Si,,1051.27,0.992,0.925
+evento_1612,No,Cobertura insuficiente,1116.62,0.897,0.897
+evento_1773,No,Cobertura insuficiente,345.89,0.917,0.701
+evento_1789,No,Cobertura insuficiente,37.80,0.529,0.177
+evento_1779,No,Cobertura insuficiente,245.36,0.997,0.814
+evento_1777,No,Sin imagenes,0,,
+evento_1785,No,Cobertura insuficiente,89.62,0.949,0.651
+evento_2672,Si,,3827.14,0.999,0.998
+evento_2685,Si,,928.68,0.999,0.989
+evento_2723,Si,,547.93,0.999,0.998
+evento_2848,Si,,484.34,0.973,0.935
+evento_3462,Si,,881.79,0.999,0.943
+evento_3627,Si,,1037.42,0.999,0.999
+evento_3618,Si,,283.36,0.999,0.974
+evento_3628,Si,,1039.18,0.999,0.999
+evento_3687,Si,,1311.57,1.000,1.000
+evento_3849,Si,,459.78,0.999,0.998
+evento_3965,Si,,1200.64,0.999,0.999
+evento_3950,Si,,985.05,0.999,0.999
+evento_3994,Si,,1155.56,0.996,0.996
+evento_4003,Si,,2346.77,0.999,0.999
+evento_4017,Si,,996.86,1.000,0.999
+evento_4131,Si,,772.48,0.999,0.999
+evento_4098,Si,,1077.07,1.000,1.000
+evento_4139,No,Cobertura insuficiente,301.04,0.879,0.879
+evento_4272,Si,,670.07,0.990,0.990
+evento_4284,No,Cobertura insuficiente,7.37,0.117,0.117
+evento_4688,Si,,2553.52,0.999,0.998
+evento_4783,Si,,2979.80,0.999,0.999
+evento_4982,Si,,841.32,0.999,0.999
+evento_5100,Si,,241.72,0.999,0.999
+evento_5136,Si,,895.31,0.999,0.997
+evento_5098,Si,,2622.24,0.999,0.999
+evento_5234,Si,,97.13,0.998,0.998
+evento_5247,Si,,205.30,0.937,0.937
+evento_5735,No,Cobertura insuficiente,800.17,0.999,0.381
+evento_6001,Si,,2397.35,0.999,0.999
+evento_6008,Si,,515.57,0.999,0.999
+evento_6244,Si,,1468.73,0.999,0.999
+evento_6321,Si,,782.69,0.999,0.999
+evento_6334,Si,,1802.39,0.999,0.999
+evento_6454,Si,,498.38,0.999,0.999
+evento_6553,Si,,361.11,0.999,0.999
+evento_6658,No,Cobertura insuficiente,19.59,0.242,0.242
+evento_7104,Si,,909.33,0.999,0.988
+evento_7169,Si,,471.37,0.999,0.999
+evento_7206,Si,,944.67,0.999,0.999
+evento_7371,Si,,616.52,0.999,0.999
+evento_7364,Si,,853.77,0.999,0.999
+evento_7473,Si,,974.96,0.999,0.999
+evento_7502,Si,,500.15,0.993,0.993
+evento_7532,Si,,312.03,0.935,0.935
+evento_8241,Si,,1096.75,0.999,0.998
+evento_8258,Si,,1632.46,0.999,0.931
+evento_8249,Si,,3752.91,0.999,0.981
+evento_8321,Si,,6799.00,0.999,0.994
+evento_8392,Si,,1872.23,0.999,0.999
+evento_8460,Si,,1085.56,0.999,0.999
+evento_8510,Si,,1351.26,0.997,0.996
+evento_8648,Si,,978.49,0.999,0.999
+evento_8719,Si,,382.38,0.999,0.999
+evento_8736,Si,,82.49,1.000,1.000
+evento_8818,Si,,1039.21,0.999,0.998
+evento_9297,No,Cobertura insuficiente,633.38,0.711,0.182
+evento_9489,Si,,1889.54,0.999,0.999
+evento_9561,Si,,827.86,0.999,0.999
+evento_9609,No,Cobertura insuficiente,944.44,0.999,0.823
+evento_9926,Si,,172.02,0.999,0.999
+evento_10071,Si,,24.07,0.992,0.992
+evento_10090,Si,,3.83,0.999,0.999
+evento_10384,Si,,2283.16,0.998,0.998
+evento_10520,No,Cobertura insuficiente,472.00,0.997,0.856
+evento_10538,Si,,181.58,0.999,0.998
+evento_10699,Si,,2326.65,0.999,0.995
+evento_10930,Si,,333.63,0.999,0.999
+evento_11002,Si,,785.11,0.997,0.997
+evento_11050,Si,,58.32,0.999,0.999
+evento_11061,Si,,115.73,0.998,0.998
+evento_11861,Si,,798.33,0.999,0.998
+evento_12008,Si,,1523.15,0.999,0.999
+evento_12170,Si,,151.22,0.999,0.999
+evento_12816,Si,,532.50,0.999,0.999
+evento_12834,Si,,145.35,0.999,0.998
+evento_0483,Si,,1415.53,0.999,0.979
+evento_1244,No,Cobertura insuficiente,1005.73,0.999,0.840
+evento_1332,No,Cobertura insuficiente,2674.95,0.999,0.827
+evento_1452,Si,,4216.18,0.999,0.999
+evento_1569,Si,,2455.62,0.999,0.999
+evento_1722,Si,,2356.76,1.000,1.000
+evento_1799,Si,,2724.63,0.977,0.977
+evento_1862,No,Cobertura insuficiente,792.53,0.519,0.519
+evento_2205,No,Cobertura insuficiente,968.26,0.919,0.431
+evento_2304,No,Cobertura insuficiente,1910.25,0.999,0.765
+evento_2865,No,Cobertura insuficiente,1302.52,0.695,0.695
+evento_2855,No,Cobertura insuficiente,93.82,0.785,0.785
+evento_3469,Si,,2445.03,0.999,0.999
+evento_3538,Si,,1100.95,0.999,0.999
+evento_3876,Si,,5688.33,0.999,0.999
+evento_3978,Si,,4115.86,0.999,0.999
+evento_4147,Si,,213.14,0.999,0.999
+evento_4855,Si,,3288.81,0.999,0.999
+evento_5125,Si,,178.96,0.999,0.999
+evento_5207,Si,,779.02,0.999,0.999
+evento_5217,No,Cobertura insuficiente,165.96,0.623,0.623
+evento_5362,No,Cobertura insuficiente,77.25,0.676,0.676
+evento_5771,Si,,1906.02,0.999,0.998
+evento_5932,Si,,965.99,0.999,0.999
+evento_5950,Si,,3802.00,0.999,0.999
+evento_6238,Si,,6991.16,0.999,0.999
+evento_6607,Si,,2623.75,0.999,0.999
+evento_6661,No,Cobertura insuficiente,2.40,0.030,0.030
+evento_6716,Si,,321.18,0.947,0.947
+evento_7094,Si,,1607.54,0.999,0.994
+evento_7141,Si,,2315.25,0.999,0.973
+evento_7131,Si,,1184.84,0.999,0.906
+evento_7204,Si,,2575.42,0.999,0.999
+evento_8141,Si,,2432.94,0.999,0.999
+evento_8246,Si,,7163.37,0.999,0.999
+evento_8352,Si,,2137.23,1.000,1.000
+evento_8544,Si,,1677.13,0.999,0.999
+evento_8540,Si,,6104.44,0.999,0.999
+evento_8686,Si,,1210.74,1.000,1.000
+evento_8716,Si,,2336.16,0.999,0.999
+evento_8856,Si,,868.55,0.999,0.999
+evento_8864,Si,,1953.50,0.999,0.999
+evento_9322,Si,,2668.39,0.999,0.998
+evento_9483,Si,,3727.64,0.999,0.999
+evento_9647,Si,,3846.15,0.999,0.999
+evento_9767,Si,,921.49,0.999,0.998
+evento_9838,Si,,373.26,0.999,0.999
+evento_9889,Si,,700.86,0.999,0.999
+evento_9885,Si,,920.86,0.999,0.999
+evento_10099,Si,,802.26,0.999,0.999
+evento_10435,Si,,1642.14,0.999,0.999
+evento_10498,Si,,895.11,0.999,0.973
+evento_10612,Si,,2883.94,0.999,0.999
+evento_10944,Si,,558.91,0.999,0.999
+evento_11021,Si,,93.61,0.999,0.999
+evento_12325,Si,,6260.90,0.999,0.999
+evento_12360,Si,,763.58,0.914,0.914
+evento_12703,Si,,1163.48,0.999,0.999
+evento_0448,Si,,5677.01,0.999,0.973
+evento_0509,No,Cobertura insuficiente,416.46,0.918,0.828
+evento_0519,No,Cobertura insuficiente,1.25,0.089,0.088
+evento_0660,No,Cobertura insuficiente,12.11,0.448,0.448
+evento_1127,Si,,829.03,0.999,0.991
+evento_1276,No,Cobertura insuficiente,38.07,0.390,0.152
+evento_1310,Si,,1591.34,0.967,0.967
+evento_1377,Si,,1762.08,0.999,0.999
+evento_1439,No,Cobertura insuficiente,232.04,0.999,0.429
+evento_1476,No,Cobertura insuficiente,547.45,0.999,0.769
+evento_1705,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_1744,No,Cobertura insuficiente,4997.45,0.842,0.842
+evento_2737,Si,,273.47,0.999,0.998
+evento_2759,Si,,5358.65,0.999,0.999
+evento_2769,Si,,2512.38,0.999,0.998
+evento_3606,Si,,781.30,0.999,0.999
+evento_3873,Si,,165.99,0.999,0.999
+evento_4048,Si,,941.39,0.999,0.999
+evento_4066,Si,,1554.57,1.000,1.000
+evento_4278,No,Cobertura insuficiente,54.62,0.171,0.171
+evento_4701,Si,,2029.79,0.999,0.999
+evento_5166,Si,,7833.16,1.000,1.000
+evento_5248,Si,,1066.76,0.914,0.914
+evento_5275,Si,,586.25,0.996,0.996
+evento_5413,No,Cobertura insuficiente,87.01,0.817,0.817
+evento_5943,Si,,480.16,0.999,0.999
+evento_6054,Si,,734.21,0.999,0.999
+evento_6532,Si,,2959.88,0.999,0.999
+evento_6593,Si,,5818.23,0.999,0.999
+evento_6665,Si,,435.58,0.999,0.995
+evento_6687,Si,,1397.76,0.999,0.999
+evento_6735,Si,,55.97,0.999,0.999
+evento_7253,Si,,1039.13,0.999,0.999
+evento_7386,Si,,403.79,0.999,0.999
+evento_7515,Si,,1956.43,0.999,0.999
+evento_8120,Si,,1713.73,0.999,0.999
+evento_8119,Si,,2904.50,0.999,0.999
+evento_8415,Si,,897.49,0.999,0.999
+evento_10720,Si,,1353.17,0.999,0.999
+evento_10777,Si,,448.92,0.999,0.999
+evento_10839,Si,,70.66,0.999,0.999
+evento_10852,Si,,407.32,0.999,0.999
+evento_11091,Si,,929.76,0.999,0.999
+evento_11218,Si,,42.59,0.999,0.999
+evento_11913,Si,,580.50,0.999,0.999
+evento_11963,Si,,2328.13,0.999,0.999
+evento_12167,Si,,2652.79,0.999,0.999
+evento_12232,Si,,4734.56,0.999,0.999
+evento_12300,Si,,419.88,0.999,0.999
+evento_12799,Si,,570.84,0.999,0.999
+evento_1801,No,Cobertura insuficiente,330.93,0.277,0.216
+evento_3613,Si,,2854.74,0.999,0.999
+evento_5255,Si,,6300.66,0.999,0.999
+evento_6462,Si,,2092.74,0.999,0.999
+evento_6511,Si,,1743.02,0.999,0.999
+evento_7291,Si,,5262.39,0.999,0.999
+evento_7543,Si,,3147.89,0.982,0.982
+evento_8101,Si,,6742.97,0.999,0.994
+evento_8220,Si,,5013.26,0.999,0.999
+evento_8550,Si,,4884.18,0.999,0.999
+evento_9728,Si,,5757.14,0.999,0.999
+evento_0125,Si,,824.49,0.999,0.998
+evento_0270,No,Cobertura insuficiente,39.22,0.187,0.070
+evento_0431,No,Cobertura insuficiente,714.36,0.829,0.693
+evento_1212,Si,,5755.07,0.999,0.999
+evento_1495,Si,,1895.84,0.999,0.999
+evento_1695,No,Cobertura insuficiente,43.89,0.111,0.111
+evento_1793,No,Cobertura insuficiente,165.34,0.927,0.825
+evento_2328,No,Cobertura insuficiente,652.02,0.578,0.226
+evento_2686,No,Cobertura insuficiente,0.00,0.999,0.000
+evento_2764,Si,,2885.42,0.967,0.967
+evento_3331,Si,,1112.21,0.999,0.978
+evento_3966,Si,,2530.82,0.999,0.999
+evento_4039,Si,,1814.69,0.999,0.999
+evento_4160,Si,,523.15,1.000,1.000
+evento_4276,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_4575,Si,,1439.88,0.999,0.996
+evento_4612,Si,,2079.83,0.999,0.999
+evento_4797,Si,,2297.54,0.999,0.999
+evento_4830,Si,,5020.64,0.999,0.999
+evento_4810,Si,,1956.67,0.999,0.999
+evento_5068,Si,,3764.15,0.999,0.999
+evento_5131,Si,,198.57,0.994,0.994
+evento_5126,Si,,627.38,0.999,0.999
+evento_5150,Si,,344.26,0.999,0.999
+evento_5229,Si,,101.02,0.992,0.992
+evento_5240,No,Cobertura insuficiente,175.94,0.854,0.854
+evento_5259,No,Cobertura insuficiente,74.11,0.453,0.451
+evento_5281,Si,,123.09,0.991,0.991
+evento_5279,Si,,199.46,0.955,0.955
+evento_5987,Si,,1835.34,0.999,0.999
+evento_6059,Si,,2653.68,0.999,0.999
+evento_6194,Si,,3335.69,0.999,0.999
+evento_6285,Si,,1331.57,0.999,0.999
+evento_6485,Si,,648.66,0.999,0.999
+evento_6499,Si,,363.74,0.999,0.999
+evento_6550,Si,,354.05,0.999,0.999
+evento_6549,Si,,439.39,0.991,0.991
+evento_6526,Si,,703.66,0.999,0.999
+evento_6525,Si,,2263.76,0.999,0.999
+evento_7495,No,Cobertura insuficiente,195.85,0.771,0.771
+evento_7526,No,Cobertura insuficiente,130.37,0.880,0.880
+evento_7521,No,Cobertura insuficiente,2258.53,0.887,0.887
+evento_7505,Si,,493.39,0.974,0.974
+evento_7497,Si,,315.90,0.999,0.999
+evento_7552,No,Cobertura insuficiente,237.14,0.777,0.777
+evento_8269,Si,,8268.53,0.999,0.999
+evento_8313,Si,,2657.37,0.999,0.999
+evento_8419,Si,,958.33,0.999,0.999
+evento_8427,Si,,1559.27,0.999,0.999
+evento_8439,Si,,3165.84,0.999,0.999
+evento_8390,Si,,1029.47,0.999,0.999
+evento_8470,Si,,4465.73,0.999,0.999
+evento_8627,Si,,627.40,1.000,1.000
+evento_8753,No,Cobertura insuficiente,60.24,0.408,0.408
+evento_8786,No,Cobertura insuficiente,76.85,0.709,0.709
+evento_8820,Si,,478.77,0.999,0.999
+evento_9308,Si,,4049.02,0.990,0.984
+evento_9290,Si,,2230.67,0.995,0.991
+evento_9467,Si,,1807.41,0.999,0.980
+evento_9756,Si,,927.39,0.999,0.999
+evento_9722,Si,,1709.81,0.999,0.999
+evento_9737,No,Cobertura insuficiente,341.44,0.293,0.293
+evento_9774,Si,,836.63,0.999,0.999
+evento_9919,Si,,398.01,1.000,1.000
+evento_9907,Si,,128.96,1.000,0.999
+evento_10514,Si,,236.08,0.997,0.936
+evento_10515,Si,,2097.42,0.999,0.966
+evento_10874,Si,,505.00,0.999,0.999
+evento_10886,Si,,205.98,0.999,0.999
+evento_10923,Si,,255.49,0.999,0.999
+evento_10914,Si,,271.87,0.999,0.999
+evento_10909,Si,,148.97,0.999,0.999
+evento_10921,Si,,157.96,0.999,0.999
+evento_10967,Si,,118.28,0.999,0.999
+evento_10996,Si,,148.21,0.999,0.999
+evento_11111,Si,,160.65,0.999,0.999
+evento_11760,Si,,1093.06,0.999,0.976
+evento_11994,Si,,741.47,0.999,0.999
+evento_12094,Si,,790.90,0.999,0.999
+evento_12097,Si,,863.60,0.999,0.999
+evento_12721,Si,,1674.01,1.000,0.998
+evento_12829,Si,,19.23,0.999,0.999
+evento_0130,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0333,No,Cobertura insuficiente,0.00,0.358,0.000
+evento_0348,No,Cobertura insuficiente,119.43,0.260,0.098
+evento_0517,No,Cobertura insuficiente,2334.16,0.853,0.632
+evento_1248,Si,,1337.87,0.999,0.999
+evento_1271,Si,,4268.28,0.999,0.985
+evento_1343,No,Cobertura insuficiente,4458.37,0.999,0.654
+evento_1498,Si,,2667.79,0.999,0.999
+evento_1470,Si,,3373.86,0.999,0.999
+evento_1484,Si,,3425.75,0.999,0.998
+evento_1533,Si,,2699.34,0.999,0.999
+evento_1618,Si,,6151.07,0.999,0.999
+evento_1688,No,Cobertura insuficiente,609.75,0.773,0.773
+evento_1714,Si,,453.06,0.992,0.991
+evento_2593,Si,,7287.93,0.999,0.999
+evento_2613,Si,,2600.33,0.998,0.987
+evento_2693,Si,,3096.34,0.999,0.999
+evento_3940,Si,,2936.32,0.999,0.999
+evento_3958,Si,,3404.00,0.999,0.999
+evento_4115,Si,,4386.18,0.999,0.999
+evento_4317,No,Cobertura insuficiente,23.69,0.283,0.283
+evento_4593,Si,,2990.52,0.999,0.998
+evento_4668,Si,,2916.51,0.999,0.999
+evento_4705,Si,,1473.78,0.999,0.999
+evento_4744,Si,,2319.63,0.999,0.999
+evento_4888,Si,,5782.84,0.999,0.999
+evento_4970,Si,,2978.33,0.999,0.999
+evento_5180,Si,,7996.86,0.999,0.999
+evento_5273,Si,,1396.02,0.999,0.999
+evento_5266,Si,,3996.73,0.999,0.999
+evento_5398,No,Cobertura insuficiente,249.94,0.802,0.802
+evento_6313,Si,,4081.27,0.999,0.999
+evento_6342,Si,,1842.26,0.999,0.999
+evento_6688,No,Cobertura insuficiente,361.47,0.662,0.662
+evento_7203,Si,,2334.41,0.999,0.999
+evento_7965,No,Cobertura insuficiente,2642.60,0.999,0.767
+evento_8307,Si,,4777.70,0.999,0.999
+evento_8351,Si,,3736.11,0.999,0.999
+evento_8543,Si,,7023.87,0.999,0.999
+evento_8877,Si,,334.44,1.000,1.000
+evento_8890,Si,,778.60,0.999,0.999
+evento_9310,Si,,5715.48,0.999,0.996
+evento_10098,Si,,116.35,0.999,0.999
+evento_10409,Si,,1900.73,0.999,0.999
+evento_10436,Si,,547.35,0.999,0.999
+evento_10756,Si,,4510.15,0.999,0.999
+evento_10905,Si,,974.80,0.999,0.999
+evento_10872,Si,,427.06,0.999,0.999
+evento_10919,Si,,604.13,0.999,0.999
+evento_11227,Si,,745.12,1.000,1.000
+evento_11823,Si,,2119.83,0.999,0.976

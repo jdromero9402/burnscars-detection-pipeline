@@ -1,0 +1,16 @@
+model,config_id,semilla,run_dir,params_M,n_train,best_epoch,duracion_min,val_auc_pr,val_iou,umbral_val,val_iou_umbral,test_auc_pr,test_auc_roc,test_iou,test_f1,test_precision,test_recall,test_iou_umbral,test_f1_umbral
+unet,G3,42,/content/drive/MyDrive/incendios_forestales/runs_limpio/unet/G3,24.45,5418,42,27.1,0.4703,0.3164,0.456,0.3169,0.6574,0.9732,0.4524,0.623,0.568,0.6897,0.4522,0.6228
+unet,G3_s7,7,/content/drive/MyDrive/incendios_forestales/runs_limpio/unet/G3_s7,24.45,5418,71,40.9,0.4784,0.3176,0.271,0.3235,0.6773,0.9738,0.4687,0.6383,0.6137,0.665,0.471,0.6404
+unet,G3_s123,123,/content/drive/MyDrive/incendios_forestales/runs_limpio/unet/G3_s123,24.45,5418,73,41.1,0.4739,0.3136,0.33,0.3164,0.6771,0.9733,0.4677,0.6373,0.6004,0.6791,0.4667,0.6364
+prithvi,FT_5e-6,42,/content/drive/MyDrive/incendios_forestales/runs_gfm/prithvi/FT_5e-6,319.34,5418,30,42.7,0.5013,0.3308,0.266,0.3373,0.6496,0.9628,0.4415,0.6125,0.6218,0.6035,0.4491,0.6198
+prithvi,FT_5e-6_s7,7,/content/drive/MyDrive/incendios_forestales/runs_gfm/prithvi/FT_5e-6_s7,319.34,5418,42,53.6,0.4977,0.3275,0.207,0.339,0.6613,0.9673,0.4521,0.6227,0.6317,0.614,0.4615,0.6316
+prithvi,FT_5e-6_s123,123,/content/drive/MyDrive/incendios_forestales/runs_gfm/prithvi/FT_5e-6_s123,319.34,5418,35,45.6,0.4983,0.33,0.241,0.34,0.6544,0.9669,0.4481,0.6189,0.6219,0.6159,0.4559,0.6262
+prithvi_meta,FT_5e-6,42,/content/runs_gfm_meta/prithvi/FT_5e-6,319.34,5418,45,140.0,0.5008,0.3261,0.18,0.3413,0.6588,0.9622,0.4458,0.6166,0.6451,0.5906,0.4593,0.6295
+prithvi_meta,FT_5e-6_s7,7,/content/runs_gfm_meta/prithvi/FT_5e-6_s7,319.34,5418,51,155.9,0.4982,0.338,0.33,0.3413,0.6652,0.9674,0.4602,0.6303,0.615,0.6464,0.4632,0.6332
+prithvi_meta,FT_5e-6_s123,123,/content/runs_gfm_meta/prithvi/FT_5e-6_s123,319.34,5418,55,164.8,0.504,0.3295,0.2,0.3433,0.6624,0.9648,0.4547,0.6252,0.6333,0.6173,0.4627,0.6326
+prithvi_cong,CONG_6e-4,42,/content/drive/MyDrive/incendios_forestales/runs_gfm/prithvi/CONG_6e-4,319.34,5418,20,17.9,0.4869,0.3237,0.521,0.3237,0.6421,0.9717,0.4409,0.612,0.5265,0.7305,0.4416,0.6126
+prithvi_cong,CONG_6e-4_s7,7,/content/drive/MyDrive/incendios_forestales/runs_gfm/prithvi/CONG_6e-4_s7,319.34,5418,26,20.8,0.4749,0.3118,0.76,0.3187,0.648,0.9725,0.4399,0.6111,0.5124,0.7568,0.4455,0.6164
+prithvi_cong,CONG_6e-4_s123,123,/content/drive/MyDrive/incendios_forestales/runs_gfm/prithvi/CONG_6e-4_s123,319.34,5418,18,18.2,0.4856,0.3238,0.467,0.3239,0.6446,0.9716,0.4456,0.6165,0.5654,0.6778,0.4457,0.6166
+prithvi_cong_meta,CONG_6e-4,42,/content/runs_gfm_meta/prithvi/CONG_6e-4,319.34,5418,20,28.7,0.481,0.3188,0.406,0.3194,0.6408,0.971,0.4451,0.616,0.549,0.7016,0.4432,0.6142
+prithvi_cong_meta,CONG_6e-4_s7,7,/content/runs_gfm_meta/prithvi/CONG_6e-4_s7,319.34,5418,20,28.9,0.4741,0.3112,0.214,0.3201,0.6475,0.9658,0.4412,0.6123,0.5968,0.6285,0.443,0.614
+prithvi_cong_meta,CONG_6e-4_s123,123,/content/runs_gfm_meta/prithvi/CONG_6e-4_s123,319.34,5418,17,26.4,0.4842,0.32,0.401,0.3209,0.6437,0.9697,0.4415,0.6125,0.5427,0.7029,0.4388,0.6099

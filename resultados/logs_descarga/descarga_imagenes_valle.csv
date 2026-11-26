@@ -1,0 +1,240 @@
+evento_id,procesado,razon,hectareas,cobertura_post,cobertura_dnbr
+evento_0342,No,Sin imagenes,0,,
+evento_0005,No,Sin imagenes,0,,
+evento_0348,No,Sin imagenes,0,,
+evento_0007,No,Sin imagenes,0,,
+evento_0008,No,Sin imagenes,0,,
+evento_0352,No,Sin imagenes,0,,
+evento_0012,No,Sin imagenes,0,,
+evento_0013,No,Sin imagenes,0,,
+evento_0357,No,Sin imagenes,0,,
+evento_0358,No,Sin imagenes,0,,
+evento_0360,No,Sin imagenes,0,,
+evento_0362,No,Sin imagenes,0,,
+evento_0017,No,Sin imagenes,0,,
+evento_0020,No,Sin imagenes,0,,
+evento_0022,No,Sin imagenes,0,,
+evento_0021,No,Sin imagenes,0,,
+evento_0025,No,Sin imagenes,0,,
+evento_0023,No,Sin imagenes,0,,
+evento_0026,No,Sin imagenes,0,,
+evento_0366,No,Sin imagenes,0,,
+evento_0032,No,Sin imagenes,0,,
+evento_0034,No,Sin imagenes,0,,
+evento_0035,No,Sin imagenes,0,,
+evento_0036,No,Sin imagenes,0,,
+evento_0374,No,Sin imagenes,0,,
+evento_0042,No,Sin imagenes,0,,
+evento_0376,No,Sin imagenes,0,,
+evento_0041,No,Sin imagenes,0,,
+evento_0375,No,Sin imagenes,0,,
+evento_0043,No,Sin imagenes,0,,
+evento_0378,No,Sin imagenes,0,,
+evento_0381,No,Sin imagenes,0,,
+evento_0046,No,Sin imagenes,0,,
+evento_0047,No,Sin imagenes,0,,
+evento_0386,No,Sin imagenes,0,,
+evento_0049,No,Sin imagenes,0,,
+evento_0048,No,Sin imagenes,0,,
+evento_0389,No,Sin imagenes,0,,
+evento_0391,No,Sin imagenes,0,,
+evento_0057,No,Cobertura insuficiente,796.75,0.899,0.554
+evento_0060,No,Cobertura insuficiente,1028.95,0.478,0.424
+evento_0059,No,Cobertura insuficiente,0.00,0.112,0.025
+evento_0395,No,Cobertura insuficiente,16.15,0.504,0.362
+evento_0061,No,Cobertura insuficiente,1378.35,0.528,0.525
+evento_0062,No,Cobertura insuficiente,1457.56,0.810,0.810
+evento_0063,No,Cobertura insuficiente,2252.68,0.855,0.814
+evento_0398,No,Cobertura insuficiente,2853.76,0.796,0.780
+evento_0065,No,Cobertura insuficiente,1380.43,0.729,0.729
+evento_0066,No,Cobertura insuficiente,334.45,0.371,0.355
+evento_0068,No,Cobertura insuficiente,3277.32,0.716,0.714
+evento_0069,No,Cobertura insuficiente,2763.25,0.839,0.809
+evento_0070,No,Cobertura insuficiente,1417.89,0.551,0.519
+evento_0071,No,Cobertura insuficiente,1422.41,0.484,0.451
+evento_0403,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0074,No,Cobertura insuficiente,841.62,0.697,0.619
+evento_0408,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0077,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0078,No,Cobertura insuficiente,0.00,0.926,0.000
+evento_0080,No,Cobertura insuficiente,2158.06,0.925,0.794
+evento_0411,No,Cobertura insuficiente,1049.68,0.677,0.471
+evento_0412,No,Cobertura insuficiente,18.50,0.761,0.097
+evento_0083,No,Cobertura insuficiente,522.67,0.882,0.370
+evento_0413,No,Cobertura insuficiente,0.00,0.671,0.000
+evento_0414,No,Cobertura insuficiente,0.00,0.984,0.000
+evento_0084,No,Cobertura insuficiente,9.73,0.944,0.007
+evento_0086,No,Cobertura insuficiente,1389.75,0.889,0.805
+evento_0417,No,Cobertura insuficiente,1215.60,0.666,0.624
+evento_0420,No,Cobertura insuficiente,464.76,0.471,0.435
+evento_0088,Si,,528.35,0.947,0.932
+evento_0090,No,Cobertura insuficiente,0.00,0.923,0.000
+evento_0092,No,Cobertura insuficiente,0.00,0.812,0.000
+evento_0093,No,Cobertura insuficiente,0.00,0.860,0.000
+evento_0095,No,Cobertura insuficiente,0.00,0.014,0.008
+evento_0094,No,Cobertura insuficiente,0.00,0.741,0.000
+evento_0098,No,Cobertura insuficiente,36.12,0.331,0.278
+evento_0097,No,Cobertura insuficiente,161.94,0.321,0.166
+evento_0435,No,Cobertura insuficiente,29.18,0.035,0.028
+evento_0101,No,Cobertura insuficiente,214.54,0.143,0.143
+evento_0438,No,Cobertura insuficiente,799.77,0.649,0.638
+evento_0103,No,Cobertura insuficiente,738.55,0.700,0.697
+evento_0441,No,Cobertura insuficiente,0.00,0.287,0.019
+evento_0108,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0110,No,Cobertura insuficiente,599.41,0.728,0.669
+evento_0109,No,Cobertura insuficiente,659.27,0.295,0.273
+evento_0111,Si,,703.60,0.990,0.915
+evento_0112,No,Cobertura insuficiente,1184.50,0.893,0.851
+evento_0113,No,Cobertura insuficiente,349.31,0.094,0.084
+evento_0114,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0115,Si,,1932.89,0.995,0.964
+evento_0452,Si,,382.03,0.998,0.989
+evento_0117,Si,,1826.49,0.992,0.931
+evento_0453,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0120,Si,,1776.12,0.970,0.962
+evento_0123,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0458,No,Cobertura insuficiente,0.00,0.538,0.000
+evento_0127,No,Cobertura insuficiente,265.12,0.877,0.175
+evento_0130,No,Cobertura insuficiente,454.31,0.782,0.428
+evento_0462,No,Cobertura insuficiente,69.21,0.875,0.062
+evento_0135,No,Cobertura insuficiente,450.80,0.650,0.588
+evento_0470,No,Cobertura insuficiente,631.38,0.822,0.820
+evento_0472,No,Cobertura insuficiente,772.77,0.884,0.869
+evento_0474,No,Cobertura insuficiente,1196.42,0.543,0.528
+evento_0476,No,Cobertura insuficiente,191.15,0.161,0.160
+evento_0147,No,Cobertura insuficiente,1850.84,0.946,0.549
+evento_0481,No,Cobertura insuficiente,2052.25,0.759,0.502
+evento_0483,No,Cobertura insuficiente,2725.77,0.839,0.635
+evento_0149,No,Cobertura insuficiente,1294.98,0.926,0.691
+evento_0485,No,Cobertura insuficiente,2345.98,0.938,0.686
+evento_0151,Si,,1196.89,0.991,0.932
+evento_0155,Si,,1544.51,0.950,0.914
+evento_0492,No,Cobertura insuficiente,160.77,0.500,0.259
+evento_0158,No,Cobertura insuficiente,773.09,0.859,0.621
+evento_0498,No,Cobertura insuficiente,1429.28,0.993,0.865
+evento_0500,No,Cobertura insuficiente,1781.96,0.907,0.862
+evento_0502,No,Cobertura insuficiente,1997.44,0.663,0.663
+evento_0162,No,Cobertura insuficiente,2403.26,0.880,0.776
+evento_0163,No,Cobertura insuficiente,997.65,0.993,0.732
+evento_0504,No,Cobertura insuficiente,1375.43,0.988,0.720
+evento_0506,No,Cobertura insuficiente,2082.36,0.834,0.676
+evento_0169,No,Cobertura insuficiente,0.00,0.001,0.001
+evento_0509,No,Cobertura insuficiente,2643.30,0.847,0.847
+evento_0172,No,Cobertura insuficiente,2.49,0.023,0.020
+evento_0173,No,Cobertura insuficiente,938.45,0.466,0.459
+evento_0511,No,Cobertura insuficiente,2043.39,0.705,0.705
+evento_0522,No,Cobertura insuficiente,2458.83,0.995,0.728
+evento_0185,Si,,2527.17,0.999,0.919
+evento_0187,Si,,2497.89,0.999,0.963
+evento_0191,Si,,2551.98,0.999,0.999
+evento_0189,Si,,1340.52,0.970,0.970
+evento_0190,Si,,2629.29,0.988,0.980
+evento_0192,Si,,2184.17,0.993,0.993
+evento_0195,Si,,2371.84,0.963,0.963
+evento_0530,Si,,2206.61,0.982,0.982
+evento_0193,No,Cobertura insuficiente,1283.24,0.990,0.760
+evento_0194,Si,,1083.44,0.928,0.927
+evento_0196,No,Cobertura insuficiente,364.74,0.809,0.763
+evento_0200,No,Cobertura insuficiente,302.25,0.687,0.574
+evento_0203,Si,,672.02,0.923,0.923
+evento_0534,No,Cobertura insuficiente,326.67,0.375,0.375
+evento_0202,No,Cobertura insuficiente,32.33,0.038,0.038
+evento_0535,No,Cobertura insuficiente,70.71,0.032,0.032
+evento_0204,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0205,No,Cobertura insuficiente,451.20,0.753,0.657
+evento_0208,Si,,2972.57,0.999,0.989
+evento_0209,Si,,3562.00,0.972,0.949
+evento_0210,Si,,2117.32,0.921,0.920
+evento_0549,No,Cobertura insuficiente,286.76,0.071,0.071
+evento_0211,No,Cobertura insuficiente,2354.62,0.897,0.882
+evento_0548,No,Cobertura insuficiente,1825.59,0.787,0.774
+evento_0547,Si,,522.20,0.944,0.943
+evento_0213,No,Cobertura insuficiente,1346.89,0.637,0.613
+evento_0212,Si,,1590.92,0.997,0.995
+evento_0550,No,Cobertura insuficiente,1667.53,0.730,0.730
+evento_0552,Si,,4733.34,0.995,0.995
+evento_0220,Si,,4030.29,0.992,0.992
+evento_0218,Si,,4213.60,0.996,0.996
+evento_0222,Si,,1254.84,0.999,0.984
+evento_0225,Si,,1658.40,0.984,0.904
+evento_0226,No,Cobertura insuficiente,143.16,0.508,0.505
+evento_0558,No,Cobertura insuficiente,0.00,0.370,0.000
+evento_0563,No,Cobertura insuficiente,2176.52,0.884,0.620
+evento_0234,No,Cobertura insuficiente,904.99,0.912,0.821
+evento_0569,No,Cobertura insuficiente,1459.42,0.769,0.766
+evento_0237,No,Cobertura insuficiente,1351.97,0.854,0.853
+evento_0573,No,Cobertura insuficiente,933.50,0.633,0.631
+evento_0574,No,Cobertura insuficiente,1119.56,0.865,0.855
+evento_0238,No,Cobertura insuficiente,8.65,0.665,0.124
+evento_0239,No,Cobertura insuficiente,2492.91,0.950,0.832
+evento_0579,No,Cobertura insuficiente,318.46,0.698,0.151
+evento_0583,No,Cobertura insuficiente,1512.18,0.799,0.748
+evento_0248,No,Cobertura insuficiente,609.60,0.566,0.565
+evento_0591,No,Cobertura insuficiente,550.51,0.793,0.357
+evento_0253,No,Cobertura insuficiente,273.06,0.780,0.755
+evento_0595,No,Cobertura insuficiente,16.59,0.134,0.019
+evento_0254,No,Cobertura insuficiente,800.88,0.937,0.396
+evento_0603,No,Cobertura insuficiente,1121.99,0.859,0.517
+evento_0258,No,Cobertura insuficiente,365.67,0.581,0.359
+evento_0260,No,Cobertura insuficiente,478.16,0.476,0.415
+evento_0259,No,Cobertura insuficiente,182.13,0.733,0.597
+evento_0605,No,Cobertura insuficiente,135.57,0.264,0.263
+evento_0264,No,Cobertura insuficiente,650.62,0.842,0.512
+evento_0612,No,Cobertura insuficiente,429.58,0.688,0.663
+evento_0266,Si,,1818.79,0.970,0.970
+evento_0614,No,Cobertura insuficiente,59.10,0.750,0.335
+evento_0268,No,Cobertura insuficiente,1037.63,0.523,0.519
+evento_0616,No,Cobertura insuficiente,0.00,0.004,0.004
+evento_0270,No,Cobertura insuficiente,782.22,0.847,0.747
+evento_0271,No,Cobertura insuficiente,503.59,0.709,0.559
+evento_0272,No,Cobertura insuficiente,956.14,0.584,0.169
+evento_0275,No,Cobertura insuficiente,2513.89,0.837,0.752
+evento_0623,No,Cobertura insuficiente,1478.66,0.959,0.867
+evento_0625,No,Cobertura insuficiente,2569.47,0.832,0.730
+evento_0281,No,Cobertura insuficiente,2913.38,0.803,0.789
+evento_0279,No,Cobertura insuficiente,1142.79,0.777,0.764
+evento_0627,No,Cobertura insuficiente,218.26,0.625,0.611
+evento_0630,No,Cobertura insuficiente,1.70,0.695,0.010
+evento_0286,No,Cobertura insuficiente,200.85,0.957,0.591
+evento_0636,Si,,530.31,0.997,0.997
+evento_0637,Si,,2051.32,0.962,0.962
+evento_0288,Si,,1783.16,0.947,0.947
+evento_0289,No,Cobertura insuficiente,1338.10,0.938,0.827
+evento_0290,Si,,1112.01,0.987,0.987
+evento_0292,Si,,3276.78,0.948,0.948
+evento_0294,Si,,860.77,0.971,0.920
+evento_0296,Si,,2604.56,0.986,0.970
+evento_0299,No,Cobertura insuficiente,106.17,0.201,0.201
+evento_0300,No,Cobertura insuficiente,794.16,0.723,0.714
+evento_0647,No,Cobertura insuficiente,1272.24,0.375,0.375
+evento_0651,No,Cobertura insuficiente,417.24,0.208,0.206
+evento_0652,No,Cobertura insuficiente,68.68,0.788,0.468
+evento_0302,No,Cobertura insuficiente,759.89,0.823,0.645
+evento_0305,Si,,2476.80,0.988,0.916
+evento_0656,No,Cobertura insuficiente,326.68,0.495,0.225
+evento_0307,No,Cobertura insuficiente,829.87,0.703,0.575
+evento_0308,Si,,1249.39,0.965,0.934
+evento_0310,No,Cobertura insuficiente,51.47,0.650,0.582
+evento_0318,No,Cobertura insuficiente,306.49,0.970,0.661
+evento_0319,Si,,2553.32,0.999,0.999
+evento_0320,No,Cobertura insuficiente,933.99,0.997,0.837
+evento_0321,Si,,3372.94,0.999,0.999
+evento_0322,Si,,1122.33,0.976,0.974
+evento_0323,Si,,2845.15,0.999,0.999
+evento_0667,Si,,552.51,0.919,0.908
+evento_0326,No,Cobertura insuficiente,284.70,0.883,0.880
+evento_0671,No,Cobertura insuficiente,147.89,0.115,0.115
+evento_0328,No,Cobertura insuficiente,1195.53,0.886,0.879
+evento_0673,No,Cobertura insuficiente,283.02,0.582,0.576
+evento_0331,No,Cobertura insuficiente,1579.75,0.636,0.630
+evento_0330,No,Cobertura insuficiente,1199.14,0.795,0.795
+evento_0329,No,Cobertura insuficiente,1416.65,0.612,0.612
+evento_0675,No,Cobertura insuficiente,1125.45,0.403,0.403
+evento_0676,No,Cobertura insuficiente,0.00,0.000,0.000
+evento_0332,No,Cobertura insuficiente,1667.72,0.985,0.448
+evento_0682,No,Cobertura insuficiente,681.09,0.901,0.720
+evento_0683,No,Cobertura insuficiente,1076.10,0.883,0.594
+evento_0686,No,Cobertura insuficiente,133.08,0.860,0.674
+evento_0693,No,Cobertura insuficiente,36.21,0.132,0.114
+evento_0698,No,Cobertura insuficiente,41.66,0.316,0.275
+evento_0699,Si,,1175.50,0.959,0.914

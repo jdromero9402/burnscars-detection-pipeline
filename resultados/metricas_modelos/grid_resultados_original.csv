@@ -1,0 +1,2 @@
+model,config_id,lr,batch_size,w_dice,weight_decay,warmup_epochs,epochs,patience,semilla,params_M,best_epoch,val_iou_best,val_auc_pr,val_auc_roc,val_f1,val_precision,val_recall,test_iou,test_f1,test_precision,test_recall,test_auc_pr,test_auc_roc,duracion_min,loss,dice_modo,seleccion,muestreo,umbral_val,val_iou_umbral,val_f1_umbral,test_iou_umbral,test_f1_umbral
+unet,C1,0.0006,16,0.5,0.0001,0,50,8,42,24.45,23,0.3255,0.4517,0.9416,0.4912,0.4405,0.5551,0.4466,0.6174,0.5809,0.6588,0.6109,0.9595,60.0,Dice+BCE,imagen,iou,uniforme,0.457,0.3258,0.4914,0.4481,0.6189

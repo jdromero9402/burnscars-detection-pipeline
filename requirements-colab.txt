@@ -1,0 +1,13 @@
+# Entrenamiento y evaluación (etapa 5), en Google Colab con GPU.
+# Colab ya trae torch, numpy, pandas, scipy y matplotlib; los notebooks instalan
+# lo demás en su primera celda.
+#
+# Modelos tradicionales (benchmark_areas_quemadas.ipynb):
+segmentation-models-pytorch
+rasterio
+#
+# Modelos fundacionales (prithvi_finetuning.ipynb, prithvi_metadatos.ipynb,
+# fewshot.ipynb, transferencia_valle.ipynb). terratorch baja numpy a <2: los
+# notebooks reinstalan después la versión de numpy de Colab.
+terratorch==1.1
+huggingface_hub

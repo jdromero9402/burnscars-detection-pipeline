@@ -1,0 +1,11 @@
+split,model,auc_pr_bootstrap_completo,auc_pr_corridas,diferencia
+test,unet,0.6706,0.6706,0.0
+test,prithvi,0.6551,0.6551,0.0
+test,prithvi_cong,0.6449,0.6449,0.0
+test,prithvi_meta,0.6621,0.6621,0.0
+test,prithvi_cong_meta,0.644,0.644,0.0
+val,unet,0.4742,0.4742,0.0
+val,prithvi,0.4991,0.4991,0.0
+val,prithvi_cong,0.4824,0.4825,-0.0001
+val,prithvi_meta,0.501,0.501,0.0
+val,prithvi_cong_meta,0.4797,0.4798,-0.0001
